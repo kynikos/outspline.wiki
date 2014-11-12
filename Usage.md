@@ -1,8 +1,10 @@
-***TODO***
-
 ### GUI
 
+***TODO***
+
 ### CLI
+
+***TODO***
 
 ```
 usage: outspline [-h] [-c FILE] [-l FILE] [-L NN] [-u] [-v] [--about]
