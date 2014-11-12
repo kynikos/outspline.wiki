@@ -5,4 +5,5 @@ Outspline is a modular outliner whose functionality can be extended with addons,
 * [[Getting started]]
 * [[Usage]]
 * [[Configuration]]
+* [[Contributing]]
 * [[Changelog]]
