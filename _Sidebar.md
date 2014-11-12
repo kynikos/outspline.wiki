@@ -1,3 +1,5 @@
+### Contents
+
 * [[Getting started]]
 * [[Usage]]
 * [[Configuration]]
