@@ -2,6 +2,8 @@ Configuration options
 
 ***TODO***
 
+Note that some keyboard shortcuts cannot be used because of upstream limitations. See also [#349](https://github.com/kynikos/outspline/issues/349).
+
 ```
 [Log]
 log_level_stdout = 1
