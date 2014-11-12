@@ -2,6 +2,7 @@
 
 ***TODO***
 
+* The rules defined in the scheduler are computed from top to bottom (cascading).
 * Note that deleting an item with active alarms and then undoing the edit will not restore the alarm (but it will still appear in the alarms log with a `[deleted]` tag.
 
 ### CLI
