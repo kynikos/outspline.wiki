@@ -10,13 +10,20 @@ Outspline has packages available for the following Linux distributions:
 
 #### Manual
 
+***TODO***
+
 This installation procedure is mostly useful to create packages for operating systems that do not provide a pre-packaged version yet.
 
-***TODO***
+Dependencies:
+* Python 2.7 or greater (not 3!)
+* wxPython 3.0.0.0 or greater
 
-##### Custom components
-
-***TODO***
+```
+$ curl -LO http://downloads.sourceforge.net/project/kynikos/arch/outspline-0.8.0.tar.bz2
+$ tar xjf outspline-0.8.0.tar.bz2
+$ cd outspline-0.8.0
+$ sudo python2 setup.py install --optimize=1
+```
 
 #### Usage
 
@@ -24,6 +31,6 @@ After the installation, an icon should have been added to the applications menu.
 
 ### Run without installing
 
-This procedure is mostly useful for testing or development.
-
 ***TODO***
+
+This procedure is mostly useful for testing or development.
