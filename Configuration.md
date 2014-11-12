@@ -47,7 +47,7 @@ old_alarms_delay = 250
 enabled = on
 initial_geometry = 900x700
 maximized = no
-tree_sash_position = 3.0
+tree_sash_position = 3.00334448161
 tree_auto_sash_gravity = yes
 logs_sash_position = 6.0
 logs_auto_sash_gravity = no
@@ -402,4 +402,7 @@ enabled = on
 
 [Plugins.wxtrayicon.Shortcuts]
 minimize = Ctrl+Shift+q
+
+[Interfaces.wxgui.SessionFiles]
+db0 = /home/dario/Desktop/new_database.osl
 ```
