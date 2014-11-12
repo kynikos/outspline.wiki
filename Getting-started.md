@@ -25,7 +25,7 @@ $ cd outspline-0.8.0
 $ sudo python2 setup.py install --optimize=1
 ```
 
-When installing additional components, some filer may have to be deleted: ***TODO***
+When installing additional components, some files may have to be deleted: ***TODO***
 
 ```
 $rm $pkgdir/usr/lib/python2.7/site-packages/outspline/__init__.py{,c,o}
