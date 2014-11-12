@@ -61,6 +61,8 @@ Dependencies:
 * wxPython 3.0.0.0 or greater
 
 ```
+$ mkdir outspline-test
+$ cd outspline-test
 $ git clone https://github.com/kynikos/outspline.git
 $ git clone https://github.com/kynikos/lib.py.configfile.git
 $ git clone https://github.com/kynikos/lib.py.plural.git
