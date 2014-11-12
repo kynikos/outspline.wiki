@@ -14,6 +14,10 @@ This installation procedure is mostly useful to create packages for operating sy
 
 ***TODO***
 
+##### Custom components
+
+***TODO***
+
 #### Usage
 
 After the installation, an icon should have been added to the applications menu. Alternatively, Outspline can be launched from the command line. See [[Usage]] for instructions.
