@@ -4,8 +4,8 @@ First make sure the [[dependencies]] are satisfied. Additionally, you will need 
 
 Start by creating a workspace directory and changing into it:
 
-    $ mkdir outspline-workspace
-    $ cd outspline-workspace
+    $ mkdir ~/Desktop/outspline-workspace
+    $ cd ~/Desktop/outspline-workspace
 
 Now clone the needed external libraries:
 
