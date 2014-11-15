@@ -1,8 +1,14 @@
-After installation, an icon should have been added to the applications menu: this will run Outspline with the default options. Alternatively, Outspline can be launched from the command line with the `outspline` command.
+After installation, an icon should have been added to the applications menu. Alternatively, Outspline can be launched from the command line.
 
 ### Command options
 
-The `-c` option sets Outspline to use a specific [[configuration]] file:
+Outspline can be executed with:
+
+    $ outspline
+
+This is the command used by the icon in the applications menu.
+
+By default, Outspline uses a [[configuration]] file located in `~/.config/outspline/outspline.conf`; if it does not exist, it creates it with the default values. The `-c` option allows using a specific configuration file:
 
     $ outspline -c /path/to/config_file
 
