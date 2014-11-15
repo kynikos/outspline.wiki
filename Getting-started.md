@@ -1,16 +1,14 @@
-In order to execute Outspline you must first [install](#Installation) it. Alternatively, set up a [[development environment]].
+In order to execute Outspline you must first [install](#installation) it. Alternatively, set up a [development environment](#development-environment).
 
 ### Installation
 
 #### Arch Linux
 
-***NO AUR PACKAGES RELEASED YET***
-
 Outspline is currently pre-packaged only for [Arch Linux](https://www.archlinux.org/): you can install it with the [outspline](https://https://aur.archlinux.org/packages/outspline) package from the AUR.
 
-Optionally, the following **components** add additional features:
+Optionally, the following *components* add additional features:
 
-* [outspline-extra](https://https://aur.archlinux.org/packages/outspline-extra) provides additional addons.
+* [outspline-extra](https://https://aur.archlinux.org/packages/outspline-extra) provides addons that may be less useful than the ones included in the main component.
 * [outspline-experimental](https://https://aur.archlinux.org/packages/outspline-experimental) provides addons that are usable but still in an incomplete state.
 * [outspline-development](https://https://aur.archlinux.org/packages/outspline-development) provides addons that help development or testing.
 

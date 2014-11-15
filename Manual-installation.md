@@ -1,6 +1,6 @@
 This installation procedure is mostly useful to create packages for operating systems that do not provide a pre-packaged version yet.
 
-### Core application
+### Core component
 
 First make sure the [[dependencies]] are satisfied.
 
@@ -11,6 +11,8 @@ Change directory to a safe workspace:
 Now download the main Outspline component. For example, for the 0.8.0 version:
 
     $ curl -LO http://downloads.sourceforge.net/project/kynikos/outspline/outspline-0.8.0.tar.bz2
+
+Navigate to https://sourceforge.net/projects/kynikos/files/outspline/ for a list of the released versions.
 
 Extract the archive and change into the extracted directory:
 
@@ -31,32 +33,25 @@ Outspline should now be ready to be run: see [[Usage]] for further instructions.
 
 ### Additional components
 
-When installing additional components, the procedure is similar as for the core component. For example, for outspline-extra 0.8.0:
+Navigate to https://sourceforge.net/projects/kynikos/files/outspline/ for a list of the available components and versions.
+
+When installing additional components, the procedure is similar as for the [core component](#core-component). For example, for outspline-extra 0.8.0:
 
     $ curl -LO http://downloads.sourceforge.net/project/kynikos/outspline/outspline-extra-0.8.0.tar.bz2
     $ tar xjf outspline-extra-0.8.0.tar.bz2
     $ cd outspline-extra-0.8.0
-
-***UNTESTED***
-
-At this stage, only build the package:
-
-    $ sudo python2 setup.py build --optimize=1
-
-Some files may have to be deleted:
-
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/extensions/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/plugins/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/components/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/info/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/info/extensions/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/info/plugins/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/conf/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/conf/extensions/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/conf/plugins/__init__.py{,c,o}
-    $ rm $pkgdir/usr/lib/python2.7/site-packages/outspline/dbdeps/__init__.py{,c,o}
-
-Now you can install the package:
-
     $ sudo python2 setup.py install --optimize=1
+
+**Note:** when creating a package for a particular package manager, the above procedure is probably run in a chroot environment; the non-core Outspline components contain files that are already provided by the core component; this means that when trying to install the generated package, it will very likely complain for conflicting files, aborting the installation. This is why, in the build instructions, you will have to delete these conflicting files after extracting the package, before moving them to the destination paths:
+
+    usr/lib/python2.7/site-packages/outspline/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/extensions/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/plugins/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/components/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/info/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/info/extensions/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/info/plugins/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/conf/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/conf/extensions/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/conf/plugins/__init__.py{,c,o}
+    usr/lib/python2.7/site-packages/outspline/dbdeps/__init__.py{,c,o}

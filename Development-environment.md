@@ -4,8 +4,8 @@ First make sure the [[dependencies]] are satisfied. Additionally, you will need 
 
 Start by creating a workspace directory and changing into it:
 
-    $ mkdir outspline-test
-    $ cd outspline-test
+    $ mkdir outspline-workspace
+    $ cd outspline-workspace
 
 Now clone the needed external libraries:
 
@@ -18,16 +18,18 @@ Then clone the main repository:
 
     $ git clone https://github.com/kynikos/outspline.git
 
+This will also already include all the additional *components* that are developed with the core *component*.
+
 Optionally clone the wiki repository:
 
     $ git clone https://github.com/kynikos/outspline.wiki.git
 
 You should now be able to run Outspline with:
 
-    $ PYTHONPATH="$PYTHONPATH:$PWD/src:" python2 ./src/scripts/outspline
+    $ ./dev/outspline.sh
 
 You can normally use the command options, for example:
 
-    $ PYTHONPATH="$PYTHONPATH:$PWD/src:" python2 ./src/scripts/outspline -c ./test.conf
+    $ ./dev/outspline.sh -c ./test.conf
 
 See [[Usage]] for further instructions.
