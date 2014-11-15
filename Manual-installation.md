@@ -10,7 +10,7 @@ Change directory to a safe workspace:
 
 Now download the main Outspline component. For example, for the 0.8.0 version:
 
-    $ curl -LO http://downloads.sourceforge.net/project/kynikos/arch/outspline-0.8.0.tar.bz2
+    $ curl -LO http://downloads.sourceforge.net/project/kynikos/outspline/outspline-0.8.0.tar.bz2
 
 Extract the archive and change into the extracted directory:
 
@@ -33,7 +33,7 @@ Outspline should now be ready to be run: see [[Usage]] for further instructions.
 
 When installing additional components, the procedure is similar as for the core component. For example, for outspline-extra 0.8.0:
 
-    $ curl -LO http://downloads.sourceforge.net/project/kynikos/arch/outspline-extra-0.8.0.tar.bz2
+    $ curl -LO http://downloads.sourceforge.net/project/kynikos/outspline/outspline-extra-0.8.0.tar.bz2
     $ tar xjf outspline-extra-0.8.0.tar.bz2
     $ cd outspline-extra-0.8.0
 
