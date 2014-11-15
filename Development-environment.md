@@ -24,6 +24,10 @@ Optionally clone the wiki repository:
 
     $ git clone https://github.com/kynikos/outspline.wiki.git
 
+Enter the `outspline` directory:
+
+    $ cd outspline
+
 You should now be able to run Outspline with:
 
     $ ./dev/outspline.sh
