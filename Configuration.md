@@ -1,6 +1,6 @@
 ### Core options
 
-#### [Log]
+##### [Log]
 
 `log_level_stdout = 1`: TODO
 
@@ -8,11 +8,11 @@
 
 `log_file = ~/.config/outspline/outspline.log`: TODO
 
-#### [Save]
+##### [Save]
 
 `default_extension = osl`: TODO
 
-#### [History]
+##### [History]
 
 `default_soft_limit = 60`: TODO
 

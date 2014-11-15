@@ -1,4 +1,4 @@
-### [Interfaces.wxgui]
+##### [Interfaces.wxgui]
 
 `enabled = on`: Enable/disable the interface.
 
@@ -34,7 +34,7 @@
 
 `contextual_shortcuts = off`: TODO
 
-### [Interfaces.wxgui.History]
+##### [Interfaces.wxgui.History]
 
 `debug = no`: TODO
 
@@ -44,13 +44,13 @@
 
 `color_saved = #0F52BA`: TODO
 
-### [Interfaces.wxgui.TreeIcons]
+##### [Interfaces.wxgui.TreeIcons]
 
 `symbol = +`: TODO
 
 `color = #0F52BA`: TODO
 
-### [Interfaces.wxgui.SessionFiles]
+##### [Interfaces.wxgui.SessionFiles]
 
 TODO
 

@@ -1,8 +1,8 @@
-### [Plugins.notify]
+##### [Plugins.notify]
 
 `enabled = on`: Enable/disable the plugin.
 
-### [Plugins.wxalarms]
+##### [Plugins.wxalarms]
 
 `enabled = on`: Enable/disable the plugin.
 
@@ -10,25 +10,25 @@
 
 `limit = 100`: TODO
 
-### [Plugins.wxalarmslog]
+##### [Plugins.wxalarmslog]
 
 `enabled = on`: Enable/disable the plugin.
 
-### [Plugins.wxcopypaste]
+##### [Plugins.wxcopypaste]
 
 `enabled = on`: Enable/disable the plugin.
 
-### [Plugins.wxdbsearch]
+##### [Plugins.wxdbsearch]
 
 `enabled = on`: Enable/disable the plugin.
 
-### [Plugins.wxdevelopment]
+##### [Plugins.wxdevelopment]
 
 `enabled = on`: Enable/disable the plugin.
 
 `simulator_delay = 1000`: TODO
 
-### [Plugins.wxdevelopment.TestFiles]
+##### [Plugins.wxdevelopment.TestFiles]
 
 TODO
 
@@ -36,11 +36,11 @@ TODO
     db1 = ~/outspline_test_2.osl
     db2 = ~/outspline_test_3.osl
 
-### [Plugins.wxlinks]
+##### [Plugins.wxlinks]
 
 `enabled = on`: Enable/disable the plugin.
 
-### [Plugins.wxlinks.TreeIcons]
+##### [Plugins.wxlinks.TreeIcons]
 
 `symbol = ~`: TODO
 
@@ -54,25 +54,25 @@ TODO
 
 `color_broken_and_target = #ED1C24`: TODO
 
-### [Plugins.wxoldalarms]
+##### [Plugins.wxoldalarms]
 
 `enabled = on`: Enable/disable the plugin.
 
-### [Plugins.wxscheduler]
+##### [Plugins.wxscheduler]
 
 `enabled = on`: Enable/disable the plugin.
 
-### [Plugins.wxscheduler.TreeIcons]
+##### [Plugins.wxscheduler.TreeIcons]
 
 `symbol = @`: TODO
 
 `color = #0F52BA`: TODO
 
-### [Plugins.wxscheduler_basicrules]
+##### [Plugins.wxscheduler_basicrules]
 
 `enabled = on`: Enable/disable the plugin.
 
-### [Plugins.wxtasklist]
+##### [Plugins.wxtasklist]
 
 `enabled = on`: Enable/disable the plugin.
 
@@ -100,7 +100,7 @@ TODO
 
 `snooze_times = 5 60 1440`: TODO
 
-### [Plugins.wxtasklist.ColumnWidths]
+##### [Plugins.wxtasklist.ColumnWidths]
 
 `database = 100`: TODO
 
@@ -116,7 +116,7 @@ TODO
 
 `alarm = 160`: TODO
 
-### [Plugins.wxtasklist.Formats]
+##### [Plugins.wxtasklist.Formats]
 
 `database = short`: TODO
 
@@ -128,7 +128,7 @@ TODO
 
 `alarm = start`: TODO
 
-### [Plugins.wxtasklist.Colors]
+##### [Plugins.wxtasklist.Colors]
 
 `past = auto`: TODO
 
@@ -142,7 +142,7 @@ TODO
 
 `overlapping = #ED1C24`: TODO
 
-### [Plugins.wxtasklist.DefaultFilter]
+##### [Plugins.wxtasklist.DefaultFilter]
 
 `mode = relative`: TODO
 
@@ -154,7 +154,7 @@ TODO
 
 `unit = minutes`: TODO
 
-### [Plugins.wxtexthistory]
+##### [Plugins.wxtexthistory]
 
 `enabled = on`: Enable/disable the plugin.
 
@@ -162,6 +162,6 @@ TODO
 
 `min_update_interval = 3`: TODO
 
-### [Plugins.wxtrayicon]
+##### [Plugins.wxtrayicon]
 
 `enabled = on`: Enable/disable the plugin.

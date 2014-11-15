@@ -1,4 +1,4 @@
-### [Interfaces.wxgui.ContextualShortcuts]
+##### [Interfaces.wxgui.ContextualShortcuts]
 
     up = k
     down = j
@@ -8,7 +8,7 @@
     focus_rightnb = .
     focus_logs = '
 
-### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook]
+##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook]
 
     cycle = Ctrl+l
     cycle_reverse = Ctrl+h
@@ -20,7 +20,7 @@
     close = w
     close_all = Shift+w
 
-### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Database]
+##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Database]
 
     expand = l
     collapse = h
@@ -36,17 +36,17 @@
     edit = e
     delete = d
 
-### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs]
+##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs]
 
     cycle = Ctrl+j
     cycle_reverse = Ctrl+k
 
-### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs.History]
+##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs.History]
 
     undo = u
     redo = r
 
-### [Interfaces.wxgui.ContextualShortcuts.RightNotebook]
+##### [Interfaces.wxgui.ContextualShortcuts.RightNotebook]
 
     cycle = Ctrl+l
     cycle_reverse = Ctrl+h
@@ -54,40 +54,40 @@
     focus_last = Ctrl+Shift+l
     close = w
 
-### [Interfaces.wxgui.ContextualShortcuts.RightNotebook.Editor]
+##### [Interfaces.wxgui.ContextualShortcuts.RightNotebook.Editor]
 
     apply = a
     find = f
     focus_text = t
 
-### [Plugins.wxalarmslog.ContextualShortcuts]
+##### [Plugins.wxalarmslog.ContextualShortcuts]
 
     find = f
 
-### [Plugins.wxcopypaste.ContextualShortcuts]
+##### [Plugins.wxcopypaste.ContextualShortcuts]
 
     cut = x
     copy = c
     paste_siblings = v
     paste_children = Shift+v
 
-### [Plugins.wxdbsearch.ContextualShortcuts]
+##### [Plugins.wxdbsearch.ContextualShortcuts]
 
     search = s
     find = f
     edit = e
 
-### [Plugins.wxlinks.ContextualShortcuts]
+##### [Plugins.wxlinks.ContextualShortcuts]
 
     focus = n
     toggle = Shift+n
 
-### [Plugins.wxscheduler.ContextualShortcuts]
+##### [Plugins.wxscheduler.ContextualShortcuts]
 
     focus = r
     toggle = Shift+r
 
-### [Plugins.wxtasklist.ContextualShortcuts]
+##### [Plugins.wxtasklist.ContextualShortcuts]
 
     prev_page = Shift+h
     next_page = Shift+l

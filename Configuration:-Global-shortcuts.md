@@ -1,4 +1,4 @@
-### [Interfaces.wxgui.GlobalShortcuts.File]
+##### [Interfaces.wxgui.GlobalShortcuts.File]
 
     new_database = Ctrl+Shift+n
     open_database = Ctrl+o
@@ -9,7 +9,7 @@
     close_all_databases =
     exit = Ctrl+q
 
-### [Interfaces.wxgui.GlobalShortcuts.Database]
+##### [Interfaces.wxgui.GlobalShortcuts.Database]
 
     undo = Ctrl+Shift+z
     redo = Ctrl+Shift+y
@@ -21,7 +21,7 @@
     edit = Ctrl+e
     delete = Ctrl+Delete
 
-### [Interfaces.wxgui.GlobalShortcuts.Edit]
+##### [Interfaces.wxgui.GlobalShortcuts.Edit]
 
     select_all = Ctrl+a
     cut = Ctrl+x
@@ -31,7 +31,7 @@
     apply = Ctrl+Enter
     apply_all = Ctrl+Shift+Enter
 
-### [Interfaces.wxgui.GlobalShortcuts.View.Databases]
+##### [Interfaces.wxgui.GlobalShortcuts.View.Databases]
 
     cycle = F3
     cycle_reverse = F2
@@ -47,18 +47,18 @@
     focus_9 =
     focus_last = Ctrl+5
 
-### [Interfaces.wxgui.GlobalShortcuts.View.Logs]
+##### [Interfaces.wxgui.GlobalShortcuts.View.Logs]
 
     show = Ctrl+F9
     cycle = F9
     cycle_reverse = F8
     focus = Ctrl+F8
 
-### [Interfaces.wxgui.GlobalShortcuts.View.Logs.Items]
+##### [Interfaces.wxgui.GlobalShortcuts.View.Logs.Items]
 
     select =
 
-### [Interfaces.wxgui.GlobalShortcuts.View.RightNotebook]
+##### [Interfaces.wxgui.GlobalShortcuts.View.RightNotebook]
 
     cycle = F5
     cycle_reverse = F4
@@ -75,48 +75,48 @@
     focus_last = Ctrl+0
     close = Ctrl+w
 
-### [Interfaces.wxgui.GlobalShortcuts.View.Editors]
+##### [Interfaces.wxgui.GlobalShortcuts.View.Editors]
 
     focus_text_area = F6
 
-### [Plugins.wxalarms.GlobalShortcuts]
+##### [Plugins.wxalarms.GlobalShortcuts]
 
     show = Ctrl+^
 
-### [Plugins.wxalarmslog.GlobalShortcuts]
+##### [Plugins.wxalarmslog.GlobalShortcuts]
 
     select =
     find =
 
-### [Plugins.wxcopypaste.GlobalShortcuts]
+##### [Plugins.wxcopypaste.GlobalShortcuts]
 
     cut = Ctrl+Shift+x
     copy = Ctrl+Shift+c
     paste = Ctrl+Shift+v
     paste_children = Ctrl+Shift+b
 
-### [Plugins.wxdbsearch.GlobalShortcuts]
+##### [Plugins.wxdbsearch.GlobalShortcuts]
 
     new_search = Ctrl+f
     start_search =
     find_item =
     edit_item =
 
-### [Plugins.wxlinks.GlobalShortcuts]
+##### [Plugins.wxlinks.GlobalShortcuts]
 
     focus =
     toggle = Ctrl+~
 
-### [Plugins.wxscheduler.GlobalShortcuts]
+##### [Plugins.wxscheduler.GlobalShortcuts]
 
     focus =
     toggle = Ctrl+@
 
-### [Plugins.wxtasklist.GlobalShortcuts]
+##### [Plugins.wxtasklist.GlobalShortcuts]
 
     scroll_to_ongoing = Ctrl+;
 
-### [Plugins.wxtasklist.GlobalShortcuts.Items]
+##### [Plugins.wxtasklist.GlobalShortcuts.Items]
 
     find_selected = Ctrl+'
     edit_selected =
@@ -125,7 +125,7 @@
     dismiss_selected = Ctrl+]
     dismiss_all = Ctrl+}
 
-### [Plugins.wxtasklist.GlobalShortcuts.Navigator]
+##### [Plugins.wxtasklist.GlobalShortcuts.Navigator]
 
     previous = Ctrl+,
     next = Ctrl+.
@@ -133,7 +133,7 @@
     set =
     reset = Ctrl+r
 
-### [Plugins.wxtasklist.GlobalShortcuts.View]
+##### [Plugins.wxtasklist.GlobalShortcuts.View]
 
     show = Ctrl+F11
     focus =
@@ -141,11 +141,11 @@
     toggle_gaps = Ctrl+<
     toggle_overlappings = Ctrl+>
 
-### [Plugins.wxtexthistory.GlobalShortcuts]
+##### [Plugins.wxtexthistory.GlobalShortcuts]
 
     undo = Ctrl+z
     redo = Ctrl+y
 
-### [Plugins.wxtrayicon.GlobalShortcuts]
+##### [Plugins.wxtrayicon.GlobalShortcuts]
 
     minimize = Ctrl+Shift+q

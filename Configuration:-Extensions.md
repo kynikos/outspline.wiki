@@ -1,22 +1,22 @@
-### [Extensions.copypaste]
+##### [Extensions.copypaste]
 
 `enabled = on`: Enable/disable the extension.
 
-### [Extensions.development]
+##### [Extensions.development]
 
 `enabled = on`: Enable/disable the extension.
 
-### [Extensions.links]
+##### [Extensions.links]
 
 `enabled = on`: Enable/disable the extension.
 
 `sync_text = yes`: TODO
 
-### [Extensions.organism]
+##### [Extensions.organism]
 
 `enabled = on`: Enable/disable the extension.
 
-### [Extensions.organism_alarms]
+##### [Extensions.organism_alarms]
 
 `enabled = on`: Enable/disable the extension.
 
@@ -28,11 +28,11 @@
 
 `old_alarms_threshold = 100`: TODO
 
-### [Extensions.organism_basicrules]
+##### [Extensions.organism_basicrules]
 
 `enabled = on`: Enable/disable the extension.
 
-### [Extensions.organism_timer]
+##### [Extensions.organism_timer]
 
 `enabled = on`: Enable/disable the extension.
 
