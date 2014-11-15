@@ -1,5 +1,7 @@
 ##### [Interfaces.wxgui.GlobalShortcuts.File]
 
+These are the shortcuts for the File main menu.
+
     new_database = Ctrl+Shift+n
     open_database = Ctrl+o
     save_database = Ctrl+s
@@ -10,6 +12,8 @@
     exit = Ctrl+q
 
 ##### [Interfaces.wxgui.GlobalShortcuts.Database]
+
+These are the shortcuts for the Database main menu.
 
     undo = Ctrl+Shift+z
     redo = Ctrl+Shift+y
@@ -23,6 +27,8 @@
 
 ##### [Interfaces.wxgui.GlobalShortcuts.Edit]
 
+These are the shortcuts for the Editor main menu.
+
     select_all = Ctrl+a
     cut = Ctrl+x
     copy = Ctrl+c
@@ -32,6 +38,8 @@
     apply_all = Ctrl+Shift+Enter
 
 ##### [Interfaces.wxgui.GlobalShortcuts.View.Databases]
+
+These are the shortcuts for the View > Databases main menu.
 
     cycle = F3
     cycle_reverse = F2
@@ -49,6 +57,8 @@
 
 ##### [Interfaces.wxgui.GlobalShortcuts.View.Logs]
 
+These are the shortcuts for the View > Logs main menu.
+
     show = Ctrl+F9
     cycle = F9
     cycle_reverse = F8
@@ -56,9 +66,13 @@
 
 ##### [Interfaces.wxgui.GlobalShortcuts.View.Logs.Items]
 
+These are the shortcuts for the View > Logs > Items main menu.
+
     select =
 
 ##### [Interfaces.wxgui.GlobalShortcuts.View.RightNotebook]
+
+These are the shortcuts for the View > Right notebook main menu.
 
     cycle = F5
     cycle_reverse = F4
@@ -77,46 +91,57 @@
 
 ##### [Interfaces.wxgui.GlobalShortcuts.View.Editors]
 
+These are the shortcuts for the View > Editor main menu.
+
     focus_text_area = F6
 
-##### [Plugins.wxalarms.GlobalShortcuts]
-
-    show = Ctrl+^
-
-##### [Plugins.wxalarmslog.GlobalShortcuts]
-
-    select =
-    find =
-
 ##### [Plugins.wxcopypaste.GlobalShortcuts]
+
+These are the shortcuts for the Database main menu.
 
     cut = Ctrl+Shift+x
     copy = Ctrl+Shift+c
     paste = Ctrl+Shift+v
     paste_children = Ctrl+Shift+b
 
+##### [Plugins.wxtrayicon.GlobalShortcuts]
+
+These are the shortcuts for the File main menu.
+
+    minimize = Ctrl+Shift+q
+
+##### [Plugins.wxtexthistory.GlobalShortcuts]
+
+These are shortcuts for the Editor main menu.
+
+    undo = Ctrl+z
+    redo = Ctrl+y
+
+##### [Plugins.wxscheduler.GlobalShortcuts]
+
+These are the shortcuts for the View > Editor > Scheduler main menu.
+
+    focus =
+    toggle = Ctrl+@
+
 ##### [Plugins.wxdbsearch.GlobalShortcuts]
+
+These are the shortcuts for the Search main menu.
 
     new_search = Ctrl+f
     start_search =
     find_item =
     edit_item =
 
-##### [Plugins.wxlinks.GlobalShortcuts]
-
-    focus =
-    toggle = Ctrl+~
-
-##### [Plugins.wxscheduler.GlobalShortcuts]
-
-    focus =
-    toggle = Ctrl+@
-
 ##### [Plugins.wxtasklist.GlobalShortcuts]
+
+These are the shortcuts for the Schedule main menu.
 
     scroll_to_ongoing = Ctrl+;
 
 ##### [Plugins.wxtasklist.GlobalShortcuts.Items]
+
+These are more shortcuts for the Schedule main menu.
 
     find_selected = Ctrl+'
     edit_selected =
@@ -127,6 +152,8 @@
 
 ##### [Plugins.wxtasklist.GlobalShortcuts.Navigator]
 
+These are the shortcuts for the Schedule > Navigator main menu.
+
     previous = Ctrl+,
     next = Ctrl+.
     apply =
@@ -135,17 +162,30 @@
 
 ##### [Plugins.wxtasklist.GlobalShortcuts.View]
 
+These are the shortcuts for the View > Schedule main menu.
+
     show = Ctrl+F11
     focus =
     show_navigator = F11
     toggle_gaps = Ctrl+<
     toggle_overlappings = Ctrl+>
 
-##### [Plugins.wxtexthistory.GlobalShortcuts]
+##### [Plugins.wxalarmslog.GlobalShortcuts]
 
-    undo = Ctrl+z
-    redo = Ctrl+y
+These are the shortcuts for the View > Logs > Alarms main menu.
 
-##### [Plugins.wxtrayicon.GlobalShortcuts]
+    select =
+    find =
 
-    minimize = Ctrl+Shift+q
+##### [Plugins.wxalarms.GlobalShortcuts]
+
+These is the shortcut for the View main menu.
+
+    show = Ctrl+^
+
+##### [Plugins.wxlinks.GlobalShortcuts]
+
+These are the shortcuts for the View > Editor > Links manager main menu.
+
+    focus =
+    toggle = Ctrl+~

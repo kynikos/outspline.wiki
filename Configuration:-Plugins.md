@@ -62,69 +62,57 @@
 
 `active_alarms = auto`: If set to `in_range`, only the active alarms in the search range will be shown in the list. If set to `all`, all the active alarms will always be shown regardless of the search range. If set to `auto`, the list will behave as `in_range` when the search range does not include the current time, and as `all` when the search range does include the current time.
 
-`show_gaps = no`: TODO
+`show_gaps = no`: If set to `yes`, the list will show entries displaying any unallocated time between the normal tasks. This value is updated upon application exit with the current status.
 
-`show_overlappings = no`: TODO
+`show_overlappings = no`: If set to `yes`, the list will show entries highlighting any time intervals that are shared by two or more tasks. This value is updated upon application exit with the current status.
 
-`autoscroll = on`: TODO
+`autoscroll = on`: If set to `yes`, the list is sorted by status ascending, and it has not been scrolled manually, it will scroll to the first ongoing item in the list at the next refresh or when changing the search filter. This value is updated upon application exit with the current status.
 
-`autoscroll_padding = 0`: TODO
+`autoscroll_padding = 0`: If set to a positive integer, when using `autoscroll` the list will scroll so that the first ongoing item is preceeded by this number of past items.
 
-`snooze_times = 5 60 1440`: TODO
+`snooze_times = 5 60 1440`: A space-separated list of integers representing the alarm snooze times, in minutes, that will be shown as predefined values in the snooze menu.
 
 ##### [Plugins.wxtasklist.ColumnWidths]
 
-`database = 100`: TODO
+These are the initial widths, in pixels, of the columns in the list. They are updated upon application exit with the current values.
 
-`heading = 300`: TODO
-
-`start = 160`: TODO
-
-`duration = 100`: TODO
-
-`end = 160`: TODO
-
-`state = 80`: TODO
-
-`alarm = 160`: TODO
+    database = 100
+    heading = 300
+    start = 160
+    duration = 100
+    end = 160
+    state = 80
+    alarm = 160
 
 ##### [Plugins.wxtasklist.Formats]
 
-`database = short`: TODO
+`database = short`: The format of the database column: if `full`, the full file path is shown; any other value will show only the file name.
 
-`start = %H:%M %a %d %b %Y`: TODO
+`start = %H:%M %a %d %b %Y`: The format of the start column: it must be a [strftime](https://docs.python.org/2/library/time.html#time.strftime)-compatible string.
 
-`duration = expanded`: TODO
+`duration = expanded`: The format of the duration column: if `compact`, a short representation of the time interval is used; any other value will show a longer representation.
 
-`end = start`: TODO
+`end = start`: The format of the end column: if `start`, the same format as the start column will be used; otherwise it must be a [strftime](https://docs.python.org/2/library/time.html#time.strftime)-compatible string.
 
-`alarm = start`: TODO
+`alarm = start`: The format of the alarm column: if `start`, the same format as the start column will be used; otherwise it must be a [strftime](https://docs.python.org/2/library/time.html#time.strftime)-compatible string.
 
 ##### [Plugins.wxtasklist.Colors]
 
-`past = auto`: TODO
+`past = auto`: The color of past tasks: if set to `system`, the normal text color is used; if set to `auto`, a less contrasting color than the normal text color will be used; otherwise it must be a color in the format `#000000`.
 
-`ongoing = #0F52BA`: TODO
+`ongoing = #0F52BA`: The color of ongoing tasks: if set to `system`, the normal text color is used; otherwise it must be a color in the format `#000000`.
 
-`future = system`: TODO
+`future = system`: The color of future tasks: if set to `system`, the normal text color is used; otherwise it must be a color in the format `#000000`.
 
-`active = #FF7E00`: TODO
+`active = #FF7E00`: The color of tasks with active alarms: if set to `system`, the normal text color is used; otherwise it must be a color in the format `#000000`.
 
-`gap = #228B22`: TODO
+`gap = #228B22`: The color of gap items: it must be a color in the format `#000000`.
 
-`overlapping = #ED1C24`: TODO
+`overlapping = #ED1C24`: The color of overlapping items: it must be a color in the format `#000000`.
 
 ##### [Plugins.wxtasklist.DefaultFilter]
 
-`mode = relative`: TODO
-
-`low = -5`: TODO
-
-`high = 1439`: TODO
-
-`type = to`: TODO
-
-`unit = minutes`: TODO
+The options in this section are used by the navigator to store its current filter. They will be updated automatically upon application exit.
 
 ##### [Plugins.wxalarms]
 
@@ -140,27 +128,27 @@
 
 ##### [Plugins.wxlinks.TreeIcons]
 
-`symbol = ~`: TODO
+`symbol = ~`: The symbol to be used at the left of items in the database tree to show that they are links or link targets. If leaving the value blank, the icon will be disabled.
 
-`color_valid = #FF7E00`: TODO
+`color_valid = #FF7E00`: The color to be used for the `symbol` icon described above in case of a valid link. It must be a string in the `#000000` format.
 
-`color_broken = #ED1C24`: TODO
+`color_broken = #ED1C24`: The color to be used for the `symbol` icon described above in case of a broken link. It must be a string in the `#000000` format.
 
-`color_target = #0F52BA`: TODO
+`color_target = #0F52BA`: The color to be used for the `symbol` icon described above in case of a link target. It must be a string in the `#000000` format.
 
-`color_valid_and_target = #FF7E00`: TODO
+`color_valid_and_target = #FF7E00`: The color to be used for the `symbol` icon described above in case of a valid link that is in turn also a link target. It must be a string in the `#000000` format.
 
-`color_broken_and_target = #ED1C24`: TODO
+`color_broken_and_target = #ED1C24`: The color to be used for the `symbol` icon described above in case of a broken link that is in turn also a link target. It must be a string in the `#000000` format.
 
 ##### [Plugins.wxdevelopment]
 
 `enabled = on`: Enable/disable the plugin.
 
-`simulator_delay = 1000`: TODO
+`simulator_delay = 1000`: The delay between each simulator action.
 
 ##### [Plugins.wxdevelopment.TestFiles]
 
-TODO
+These are the files that will be automatically created by the simulator.
 
     db0 = ~/outspline_test_1.osl
     db1 = ~/outspline_test_2.osl
