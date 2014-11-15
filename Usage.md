@@ -1,37 +1,27 @@
-An icon should have been added to the applications menu. Alternatively, Outspline can be launched from the command line with the `outspline` command.
+After installation, an icon should have been added to the applications menu: this will run Outspline with the default options. Alternatively, Outspline can be launched from the command line with the `outspline` command.
 
-### GUI
+### Command options
 
-* The rules defined in the scheduler are computed from top to bottom (cascading).
-* Note that deleting an item with active alarms and then undoing the edit will not restore the alarm (but it will still appear in the alarms log with a `[deleted]` tag.
+The `-c` option sets Outspline to use a specific [[configuration]] file:
 
-### CLI
+    $ outspline -c /path/to/config_file
 
-    usage: outspline [-h] [-c FILE] [-l FILE] [-L NN] [-u] [-v] [--about]
+For a full list of the supported options, run:
 
-    Outspline, a highly modular and extensible outliner.
+    $ outspline --help
 
-    optional arguments:
-      -h, --help            show this help message and exit
-      -c FILE, --config FILE
-                            set the configuration file name: a relative or full
-                            path can be specified (default:
-                            /home/dario/.config/outspline/outspline.conf)
-      -l FILE, --logfile FILE
-                            set the log file name: a relative or full path can be
-                            specified (default:
-                            /home/dario/.config/outspline/outspline.log, see also
-                            --loglevel option)
-      -L NN, --loglevel NN  a 2-digit number (in base 4, from 00 to 33) whose
-                            digits define the verbosity of, respectively, stdout
-                            and file log messages; 0) disabled; 1) essential
-                            reports; 2) normal verbosity; 3) debug mode; digits
-                            different from 0,1,2,3 will default to the respective
-                            value set in the configuration file (default: 10, see
-                            also --logfile option)
-      -u, --config-update   only create or update the configuration file, then
-                            exit
-      -v, --version         show program's version number, copyright and license
-                            information, then exit
-      --about               show information on the installed components and
-                            addons, then exit
+### Interface
+
+Once Outspline is started for the first time, a blank window will appear. In order to start working on a database, a new one must be created by selecting New from the File menu (or pressing `Ctrl+Shift+n`).
+
+***TODO***
+
+* Add some screenshots
+* Describe the generic elements in the interface (notebooks, database tree, logs)
+* Describe the meaning of the tree icons
+* Describe the history log
+* Describe the alarms log
+  * Note that deleting an item with active alarms and then undoing the edit will not restore the alarm (but it will still appear in the alarms log with a `[deleted]` tag.
+* Describe the editor tab
+  * The rules defined in the scheduler are computed from top to bottom (cascading).
+* Describe the schedule view and the navigator

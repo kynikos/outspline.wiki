@@ -1,3 +1,5 @@
+By default, the configuration file is located in `~/.config/outspline/outspline.conf`. A different file can be used by launching Outspline with the `-c` flag; see [[Usage]] for details. The file will be created with the default values the first time that Outspline is run.
+
 ### Core options
 
 ##### [Log]
