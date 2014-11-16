@@ -6,9 +6,12 @@ The following dependencies must be satisfied in order to run Outspline:
 Optionally, installing the following libraries will enable some features:
 
 * To prevent opening multiple instances with the same configuration file:
-  * [Python 2 bindings for DBUS](http://www.freedesktop.org/wiki/Software/DBusBindings) (python2-dbus)
-  * [GLib bindings for DBUS](http://www.freedesktop.org/wiki/Software/DBusBindings) (dbus-glib)
+  * [Python 2 bindings for DBUS](http://www.freedesktop.org/wiki/Software/DBusBindings)
+    (python2-dbus)
+  * [GLib bindings for DBUS](http://www.freedesktop.org/wiki/Software/DBusBindings)
+    (dbus-glib)
 
 * For desktop notifications (*notify* plugin):
   * [libnotify](http://library.gnome.org/devel/notification-spec/)
-  * [Python 2 bindings for GObject](https://live.gnome.org/PyGObject) (python2-gobject)
+  * [Python 2 bindings for GObject](https://live.gnome.org/PyGObject)
+    (python2-gobject)

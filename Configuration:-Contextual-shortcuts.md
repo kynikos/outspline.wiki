@@ -26,7 +26,8 @@ These shortcuts are available when the left notebook is focused.
 
 ##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Database]
 
-These shortcuts are available when the database tree in the left notebook is focused.
+These shortcuts are available when the database tree in the left notebook is
+focused.
 
     expand = l
     collapse = h
@@ -51,7 +52,8 @@ These shortcuts are available when the logs in the left notebook are focused.
 
 ##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs.History]
 
-These shortcuts are available when the history log in the left notebook is focused.
+These shortcuts are available when the history log in the left notebook is
+focused.
 
     undo = u
     redo = r
@@ -68,7 +70,8 @@ These shortcuts are available when the right notebook is focused.
 
 ##### [Interfaces.wxgui.ContextualShortcuts.RightNotebook.Editor]
 
-These shortcuts are available when an item editor in the right notebook is focused.
+These shortcuts are available when an item editor in the right notebook is
+focused.
 
     apply = a
     find = f
@@ -76,7 +79,8 @@ These shortcuts are available when an item editor in the right notebook is focus
 
 ##### [Plugins.wxcopypaste.ContextualShortcuts]
 
-These shortcuts are available when the database tree in the left notebook is focused.
+These shortcuts are available when the database tree in the left notebook is
+focused.
 
     cut = x
     copy = c
@@ -85,7 +89,8 @@ These shortcuts are available when the database tree in the left notebook is foc
 
 ##### [Plugins.wxdbsearch.ContextualShortcuts]
 
-These shortcuts are available when a search tab in the right notebook is focused.
+These shortcuts are available when a search tab in the right notebook is
+focused.
 
     search = s
     find = f
@@ -93,20 +98,23 @@ These shortcuts are available when a search tab in the right notebook is focused
 
 ##### [Plugins.wxscheduler.ContextualShortcuts]
 
-These shortcuts are available when the scheduler plugin in an item editor in the right notebook is focused.
+These shortcuts are available when the scheduler plugin in an item editor in
+the right notebook is focused.
 
     focus = r
     toggle = Shift+r
 
 ##### [Plugins.wxalarmslog.ContextualShortcuts]
 
-These shortcuts are available when the alarms log in the left notebook is focused.
+These shortcuts are available when the alarms log in the left notebook is
+focused.
 
     find = f
 
 ##### [Plugins.wxtasklist.ContextualShortcuts]
 
-These shortcuts are available when the schedule tab in the right notebook is focused.
+These shortcuts are available when the schedule tab in the right notebook is
+focused.
 
     prev_page = Shift+h
     next_page = Shift+l
@@ -127,7 +135,8 @@ These shortcuts are available when the schedule tab in the right notebook is foc
 
 ##### [Plugins.wxlinks.ContextualShortcuts]
 
-These shortcuts are available when the links manager plugin in an item editor in the right notebook is focused.
+These shortcuts are available when the links manager plugin in an item editor
+in the right notebook is focused.
 
     focus = n
     toggle = Shift+n
