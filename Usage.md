@@ -114,7 +114,8 @@ complex scenarios. The rules here defined are computed from top to bottom, so
 that any except rules can be used to filter the rules above, but not those put
 below.
 
-In order to add a new rule, activate the "Add..." button.
+In order to add a new rule, select the "Add..." button: the rules list panel
+will be replaced by the rule editor.
 
 [[screenshots/scheduler_edit-0.8.1.png]]
 
