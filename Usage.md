@@ -44,8 +44,8 @@ The user can interact with the database in several ways:
   of the interface is focused, and can be
   [[customized|Configuration: contextual shortcuts]].
 
-**Throughout this guide, only one of these methods will be used in examples,
-usually the main menu action, for simplicity and conciseness.**
+Throughout this guide, only one of these methods will be used in examples,
+usually the main menu action, for simplicity and conciseness.
 
 #### Overview
 
@@ -157,10 +157,21 @@ the default view; the "Apply" button applies the filter set by the following
 controls; the "Set" button behaves like "Apply", but also stores the set filter
 as the new default, which will be used by "Reset" and when opening Outspline.
 
-Next there are the real filter buttons; the first choice control allows
+Next there are the specific filter buttons; the first choice control allows
 selecting one among "Relative", "Date" and "Month":
 
-***TODO***
+* "Relative" allows setting an interval that depends on the current time, and
+  will automatically refresh the list when due. The next controls allow
+  defining the filter in the "From N to N [time unit]" or "From N for N
+  [time unit]" forms, where if N is a negative number, it represents a time
+  distance in the past, while positive numbers are time distances in the
+  future.
+* "Date" sets a regular interval between two fixed dates, from midnight to
+  midnight, in the form "From [date] to [date]" or "From [date] for N
+  [time unit]".
+* "Month" sets an irregular interval between two fixed month first days (at
+  midnight), in the form "From [month] [year] to [month] [year]" or "From
+  [month] [year] for N [time unit]".
 
 Below the filters, the actual list can be found: it displays data for each
 event in 7 columns whose appearance can be customized in the configuration
