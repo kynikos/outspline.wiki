@@ -1,7 +1,16 @@
 ### Contents
 
+* [[Home]]
 * [[Getting started]]
+  * [[Dependencies]]
+  * [[Manual installation]]
+  * [[Development environment]]
 * [[Usage]]
 * [[Configuration]]
+  * [[Extensions|Configuration: Extensions]]
+  * [[Interfaces|Configuration: Interfaces]]
+  * [[Plugins|Configuration: Plugins]]
+  * [[Global shortcuts|Configuration: Global shortcuts]]
+  * [[Contextual shortcuts|Configuration: Contextual shortcuts]]
 * [[Contributing]]
 * [[Changelog]]
