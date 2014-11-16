@@ -40,9 +40,10 @@ The user can interact with the database in several ways:
   shown next to the respective items in the main menu, and can be
   [[customized|Configuration: global shortcuts]].
 * Many actions can also be executed through special *contextual* keyboard
-  shortcuts, disabled by default, that are available depending on what element
-  of the interface is focused, and can be
-  [[customized|Configuration: contextual shortcuts]].
+  shortcuts, that also allow for easy mouseless navigation; these shortcuts are
+  available depending on what element of the interface is focused, and can be
+  [[customized|Configuration: contextual shortcuts]]. They are disabled by
+  default.
 
 Throughout this guide, only one of these methods will be used in examples,
 usually the main menu action, for simplicity and conciseness.

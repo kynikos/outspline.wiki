@@ -65,9 +65,9 @@ documented separately:
 * [[global shortcuts|Configuration: Global shortcuts]] correspond to actions in
   the main menu, and are always available.
 * [[contextual shortcuts|Configuration: Contextual shortcuts]] are available
-  only if certain parts of the interface have focus, and allow using easier
-  shortcuts as alternatives to the global ones. Note that contextual shortcuts
-  are disabled by default.
+  only if certain parts of the interface have focus, and allow easy mouseless
+  navigation, besides providing simpler shortcuts as alternatives to the global
+  ones. Note that contextual shortcuts are disabled by default.
 
 Note that some key combinations cannot be used because of upstream limitations.
 See also [#349](/kynikos/outspline/issues/349).
