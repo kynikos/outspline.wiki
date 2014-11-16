@@ -6,3 +6,6 @@ The main tasks where help would be greatly appreciated at this stage are:
 * Expanding the documentation (this very wiki).
 * [Black-box testing](http://en.wikipedia.org/wiki/Black-box_testing) and bug
   reporting.
+
+All contributors will be given credit in the About window of the application
+and wherever else applicable :)
