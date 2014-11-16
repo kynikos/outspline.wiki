@@ -134,21 +134,54 @@ You may have noticed that some icons can appear next to database items.
 
 [[screenshots/tree_icons-0.8.1.png]]
 
-A `+` means that the item has multiline text. A `@` means that the item has
+A "+" means that the item has multiline text. A "@" means that the item has
 some event rules set. The characters used by these icons can be set or even
 disabled in the configuration file.
 
 #### Schedule view
 
-***TODO: Describe the schedule view and the navigator***
+The schedule view lists the events that will happen in a certain time interval.
 
 [[screenshots/schedule-0.8.1.png]]
 
+The notebook tab displays the number of active alarms, regardless of the set
+interval.
+
+At the top there is the filter, that is used to set the time interval to be
+shown. The filter can be shown and hidden, and its items can be customized in
+the configuration file.
+
+The "<" and ">" buttons respectively go back or forward
+by the currently set time interval (pagination); the "Reset" button restores
+the default view; the "Apply" button applies the filter set by the following
+controls; the "Set" button behaves like "Apply", but also stores the set filter
+as the new default, which will be used by "Reset" and when opening Outspline.
+
+Next there are the real filter buttons; the first choice control allows
+selecting one among "Relative", "Date" and "Month":
+
+***TODO***
+
+Below the filters, the actual list can be found: it displays data for each
+event in 7 columns whose appearance can be customized in the configuration
+file.
+
+By default, past events are listed with a less contrasting font color; ongoing
+events are listed in blue; future events are listed with the normal font color.
+All the colors can be set in the configuration file.
+
 [[screenshots/schedule_columns-0.8.1.png]]
+
+When an alarm is activated, it will be shown with an amber font in the list.
 
 [[screenshots/schedule_alarm-0.8.1.png]]
 
+The list can also be set to show gaps (unallocated time), in green, and
+overlappings (time intervals that are used by two or more events), in red.
+
 [[screenshots/schedule_colors-0.8.1.png]]
+
+Alarms can be snoozed or dismissed with dedicated menu actions.
 
 [[screenshots/schedule_snooze-0.8.1.png]]
 
