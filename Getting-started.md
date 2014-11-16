@@ -8,7 +8,7 @@ Alternatively, set up a [development environment](#development-environment).
 Outspline is currently pre-packaged only for
 [Arch Linux](https://www.archlinux.org/): you can install it with the
 [outspline](https://https://aur.archlinux.org/packages/outspline) package from
-the AUR.
+the AUR. This component already includes the Organism addons.
 
 Optionally, the following *components* add additional features:
 

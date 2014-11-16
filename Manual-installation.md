@@ -13,6 +13,8 @@ Now download the main Outspline component. For example, for the 0.8.0 version:
 
     $ curl -LO http://downloads.sourceforge.net/project/kynikos/outspline/outspline-0.8.0.tar.bz2
 
+The main component already includes the Organism addons.
+
 Navigate to https://sourceforge.net/projects/kynikos/files/outspline/ for a
 list of the released versions.
 
