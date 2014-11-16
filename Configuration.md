@@ -70,7 +70,7 @@ documented separately:
   are disabled by default.
 
 Note that some key combinations cannot be used because of upstream limitations.
-See also [#349](https://github.com/kynikos/outspline/issues/349).
+See also [#349](/kynikos/outspline/issues/349).
 
 #### Plugins
 
