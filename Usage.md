@@ -143,21 +143,31 @@ disabled in the configuration file.
 ***TODO: Describe the schedule view and the navigator***
 
 [[screenshots/schedule-0.8.1.png]]
+
 [[screenshots/schedule_columns-0.8.1.png]]
+
 [[screenshots/schedule_alarm-0.8.1.png]]
+
 [[screenshots/schedule_colors-0.8.1.png]]
+
 [[screenshots/schedule_snooze-0.8.1.png]]
 
 #### Alarms log
 
-***TODO: Note that deleting an item with active alarms and then undoing the edit
-will not restore the alarm (but it will still appear in the alarms log with
-a `[deleted]` tag.***
+When active alarms are snoozed, dismissed or their associated items deleted,
+the action will be added to the alarms log, which is identified by a bell icon.
 
 [[screenshots/alarms-0.8.1.png]]
 
+Note that action on alarms are treated separately from the other database
+actions, so undoing the last database action will not restore any closed
+alarms. Nonetheless, it is easy to find the item associated to an alarm in the
+log by right-clicking on it or using the keyboard shortcut shown next to the
+same action under the "View" menu.
+
 #### Database search
 
-***TODO***
+Items in the open databases can be searched with the dedicated search
+interface.
 
 [[screenshots/search-0.8.1.png]]
