@@ -7,6 +7,8 @@
   * [[Manual installation]]
   * [[Development environment]]
 * [[Usage]]
+  * [[Feature tour]]
+  * [[Keyboard shortcuts]]
 * [[Configuration]]
   * [[Extensions|Configuration: Extensions]]
   * [[Interfaces|Configuration: Interfaces]]
