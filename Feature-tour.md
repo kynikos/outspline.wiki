@@ -16,14 +16,14 @@ The user can interact with the database in several ways:
 * Some actions can be executed through buttons and other controls. The buttons
   that have an underlined character can be also activated by pressing `Alt`
   plus the underlined character.
-* Almost every action can be executed with *global* keyboard shortcuts that are
-  shown next to the respective items in the main menu, and can be
+* Almost every action can be executed with *global* [[Keyboard shortcuts]] that
+  are shown next to the respective items in the main menu, and can be
   [[customized|Configuration: global shortcuts]].
-* Many actions can also be executed through special *contextual* keyboard
-  shortcuts, that also allow for easy mouseless navigation; these shortcuts are
-  available depending on what element of the interface is focused, and can be
-  [[customized|Configuration: contextual shortcuts]]. They are disabled by
-  default.
+* Many actions can also be executed through special *contextual*
+  [[Keyboard shortcuts]], that also allow for easy mouseless navigation; these
+  shortcuts are available depending on what element of the interface is
+  focused, and can be [[customized|Configuration: contextual shortcuts]]. They
+  are disabled by default.
 
 Throughout this tour, only one of these methods will be used in examples,
 usually the main menu action, for simplicity and conciseness.

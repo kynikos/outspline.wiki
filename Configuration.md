@@ -59,7 +59,7 @@ See [[Configuration: Interfaces]].
 
 ##### Keyboard shortcuts
 
-The *wxgui* interface supports two groups of keyboard shortcuts, which are
+The *wxgui* interface supports two groups of [[Keyboard shortcuts]], which are
 documented separately:
 
 * [[global shortcuts|Configuration: Global shortcuts]] correspond to actions in
