@@ -1,7 +1,7 @@
 ### External libraries
 
 Outsline would not exist without the work done by all the people who work on
-the open-source libraries it relies upon.
+the open-source projects it relies upon.
 
 Just to mention some:
 
