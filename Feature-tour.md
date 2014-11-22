@@ -3,7 +3,7 @@ Outspline.
 
 ### User input
 
-The user can interact with the database in several ways:
+First an introduction to the ways to interact with the opened databases:
 
 * The main menu at the top gives access to almost all the actions that can be
   done. It can be browsed with the mouse, or it can be opened with `F10`. The
@@ -28,9 +28,18 @@ The user can interact with the database in several ways:
 Throughout this tour, only one of these methods will be used in examples,
 usually the main menu action, for simplicity and conciseness.
 
-### Overview
+### Creating a new database
 
-In the simplest case, the main window will only show the database tree, and by
+Once Outspline is started for the first time, a blank window will appear. In
+order to start working on a database, a new one must be created by selecting
+"New..." from the "File" menu.
+
+[[screenshots/nodb-0.8.1.png]]
+
+### The main interface areas
+
+Please take one moment to distinguish the main areas of the interface. In the
+simplest case, the main window will only show the database tree, and by
 default the logs right below.
 
 [[screenshots/unsplit-0.8.1.png]]
@@ -44,33 +53,13 @@ tiled next to the database tree.
 
 [[screenshots/split-0.8.1.png]]
 
-### Creating a new database
-
-Once Outspline is started for the first time, a blank window will appear. In
-order to start working on a database, a new one must be created by selecting
-"New..." from the "File" menu.
-
-[[screenshots/nodb-0.8.1.png]]
+### Creating an item
 
 To create an item, select the dedicated action from the "Database" menu.
 
 [[screenshots/firstitem-0.8.1.png]]
 
-### Undo and redo
-
-The log that displays the history of the database is associated to a small
-notebook icon with a pencil.
-
-[[screenshots/history-0.8.1.png]]
-
-Entries with a blue rectangle at the left are actions that are done and saved
-in the database; entries with an amber rectangle are actions that are done but
-have not been saved yet; entries without a colored rectangle are actions that
-have been undone. These colors can be customized in the configuration file.
-
-### Editing an item
-
-In order to edit an item, select the dedicated action from the menu.
+In order to edit the item, select the dedicated action from the menu.
 
 [[screenshots/edit-0.8.1.png]]
 
@@ -78,22 +67,24 @@ An editor tab will be opened in the right notebook.
 
 [[screenshots/editor-0.8.1.png]]
 
-Here it is possible to change its text.
+Here it is possible to change the item's text. If some editor plugins are
+installed, they will appear above the text area: to access them, expand the
+respective bar by clicking on it or highlighting it with `Tab` and pressing
+`Enter` or `Space`.
 
-If some editor plugins are installed, they will appear above the text area:
-to access them, expand the respective bar by clicking on it or highlighting it
-with `Tab` and pressing `Enter` or `Space`.
+In order to apply the changes, use the dedicated menu action.
 
 #### Scheduling events
 
-The scheduler plugin allows setting events associated to an item.
+In the item's editor, above the text area, you can find the scheduler plugin,
+if installed and enabled: this allows associating event rules to an item.
 
 [[screenshots/scheduler-0.8.1.png]]
 
 Multiple event rules can be associated to the same item, allowing to create
-complex scenarios. The rules here defined are computed from top to bottom, so
-that any except rules can be used to filter the rules above, but not those put
-below.
+complex recurrence scenarios. The rules here defined are computed from top to
+bottom, so that any except rules can be used to filter the rules above, but not
+those put below.
 
 In order to add a new rule, select the "Add..." button: the rules list panel
 will be replaced by the rule editor.
@@ -109,6 +100,8 @@ local time; "UTC" means that the selected dates and times will be based on the
 UTC time, and will always happen at the set time wherever the system that
 opened the database is located.
 
+Again, use the dedicated menu action to apply the changes.
+
 ### Database tree icons
 
 You may have noticed that some icons can appear next to database items.
@@ -118,6 +111,25 @@ You may have noticed that some icons can appear next to database items.
 A "+" means that the item has multiline text. A "@" means that the item has
 some event rules set. The characters used by these icons can be set or even
 disabled in the configuration file.
+
+### Database search
+
+Items in the open databases can be searched with the dedicated search
+interface.
+
+[[screenshots/search-0.8.1.png]]
+
+### Undo and redo
+
+The log that displays the history of the database is associated to a small
+notebook icon with a pencil.
+
+[[screenshots/history-0.8.1.png]]
+
+Entries with a blue rectangle at the left are actions that are done and saved
+in the database; entries with an amber rectangle are actions that are done but
+have not been saved yet; entries without a colored rectangle are actions that
+have been undone. These colors can be customized in the configuration file.
 
 ### Schedule view
 
@@ -189,10 +201,3 @@ actions, so undoing the last database action will not restore any closed
 alarms. Nonetheless, it is easy to find the item associated to an alarm in the
 log by right-clicking on it or using the keyboard shortcut shown next to the
 same action under the "View" menu.
-
-### Database search
-
-Items in the open databases can be searched with the dedicated search
-interface.
-
-[[screenshots/search-0.8.1.png]]
