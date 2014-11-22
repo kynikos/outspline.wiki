@@ -3,22 +3,23 @@ Alternatively, set up a [development environment](#development-environment).
 
 ### Installation
 
+Outspline is released in *components*, which are groups of addons. The main
+*component*, which contains the core application and the Organism addons, is
+simply called **outspline**. Optionally, the following *components* add more
+features:
+
+* **outspline-extra** — Provides addons that might be less useful than the ones
+  included in the main component.
+* **outspline-experimental** — Provides addons that are usable but still in an
+  incomplete state.
+* **outspline-development** — Provides addons that help development or testing.
+
+Outspline is currently pre-packaged only for [Arch Linux](#arch-linux); for
+other operating systems, see [[Manual installation]].
+
 #### Arch Linux
 
-Outspline is currently pre-packaged only for
-[Arch Linux](https://www.archlinux.org/): you can install it with the
-[outspline](https://https://aur.archlinux.org/packages/outspline) package from
-the AUR. This component already includes the Organism addons.
-
-Optionally, the following *components* add additional features:
-
-* [outspline-extra](https://https://aur.archlinux.org/packages/outspline-extra)
-  provides addons that may be less useful than the ones included in the main
-  component.
-* [outspline-experimental](https://https://aur.archlinux.org/packages/outspline-experimental)
-  provides addons that are usable but still in an incomplete state.
-* [outspline-development](https://https://aur.archlinux.org/packages/outspline-development)
-  provides addons that help development or testing.
+Read [[Installation in Arch Linux]].
 
 #### Other operating systems
 

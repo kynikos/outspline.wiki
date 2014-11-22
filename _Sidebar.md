@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Getting started]]
   * [[Dependencies]]
+  * [[Installation in Arch Linux]]
   * [[Manual installation]]
   * [[Development environment]]
 * [[Usage]]
