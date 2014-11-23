@@ -16,5 +16,5 @@ management features and turns the application into a personal organizer.
 * [[Acknowledgements]]
 * [[Changelog]]
 
-See also the [website](http://kynikos.github.io/outspline/) and the project
+See also the [website](https://kynikos.github.io/outspline/) and the project
 page on [SourceForge](https://sourceforge.net/projects/outspline/).
