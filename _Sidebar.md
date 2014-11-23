@@ -15,6 +15,7 @@
   * [[Plugins|Configuration: Plugins]]
   * [[Global shortcuts|Configuration: Global shortcuts]]
   * [[Contextual shortcuts|Configuration: Contextual shortcuts]]
+* [[Troubleshooting]]
 * [[Support, discussions, contacts|Contacts]]
 * [[Contributing]]
 * [[Acknowledgements]]

@@ -10,6 +10,7 @@ management features and turns the application into a personal organizer.
 * [[Getting started]]
 * [[Usage]]
 * [[Configuration]]
+* [[Troubleshooting]]
 * [[Support, discussions, contacts|Contacts]]
 * [[Contributing]]
 * [[Acknowledgements]]
