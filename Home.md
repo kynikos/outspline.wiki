@@ -17,6 +17,3 @@ management features and turns the application into a personal organizer.
 
 See also the [website](http://kynikos.github.io/outspline/) and the project
 page on [SourceForge](https://sourceforge.net/projects/outspline/).
-
-Outspline is distributed under the terms of the
-[GNU General Public License v3.0](http://www.gnu.org/copyleft/gpl.html).
