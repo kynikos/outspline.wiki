@@ -9,14 +9,13 @@ Change directory to a safe workspace:
 
     $ cd ~/Desktop
 
-Now download the main Outspline component. For example, for the 0.8.1 version:
+Now download the main Outspline component: navigate to
+https://sourceforge.net/projects/outspline/files/main/ for a list of the
+released versions. For example, for the 0.8.1 version:
 
     $ curl -LO http://downloads.sourceforge.net/project/outspline/main/outspline-0.8.1.tar.bz2
 
 The main component already includes the Organism addons.
-
-Navigate to https://sourceforge.net/projects/outspline/files/main/ for a
-list of the released versions.
 
 Extract the archive and change into the extracted directory:
 
