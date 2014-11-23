@@ -11,9 +11,11 @@ letter. Once opened, it can be navigated with the arrow keys, and the various
 underlined letters can be used to quickly activate the respective entries.
 
 Many actions of the main menu are associated to shortcuts that can be accessed
-without the need to open the menu. By default, these shortcuts are all
-executed with `Ctrl` plus optionally `Shift` and another key; they can however
-be customized, see [[Configuration: Global shortcuts]].
+without the need to open the menu: the key combinations are shown next to the
+various menu entries, and in [[Cheatsheet#global-shortcuts]] you can see a
+summary of their defaults. By default, these shortcuts are all executed with
+`Ctrl` plus optionally `Shift` and another key; they can however be customized,
+see [[Configuration: Global shortcuts]].
 
 Note that when the text area of an item's editor is focused, all the pending
 changes can be applied with `Ctrl+Enter`, regardless of whether the
@@ -59,4 +61,13 @@ Note that contextual are disabled by default: see
 Contextual shortcuts can be customized, see
 [[Configuration: Contextual shortcuts]].
 
-***EXPAND***
+[[Cheatsheet#contextual-shortcuts]] shows a summary of the default contextual
+shortcuts, however there is a group of them which deserves a special mention,
+since they are actually available throughout the whole interface and are used
+to ease the navigation with the keyboard:
+
+* `,` sets focus to the database tree in the left notebook.
+* `.` sets focus to the tab currently open in the right notebook, if any.
+* `'` sets focus to the logs area in the left notebook.
+* `k`, `j`, `h` and `l` are used to mirror the arrow keys in the Vim way,
+  respectively `Up`, `Down`, `Left` and `Right`.
