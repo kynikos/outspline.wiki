@@ -3,6 +3,10 @@ By default, the configuration file is located in
 Outspline with the `-c` flag; see [[Usage]] for details. The file will be
 created with the default values the first time that Outspline is run.
 
+See [[Configuration: Tips]] for some recommended tweaks.
+
+Keep reading for the complete documentation.
+
 ### Core options
 
 ##### [Log]

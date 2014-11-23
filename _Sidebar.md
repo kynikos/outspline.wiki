@@ -10,6 +10,7 @@
   * [[Feature tour]]
   * [[Keyboard shortcuts]]
 * [[Configuration]]
+  * [[Tips|Configuration: Tips]]
   * [[Extensions|Configuration: Extensions]]
   * [[Interfaces|Configuration: Interfaces]]
   * [[Plugins|Configuration: Plugins]]
