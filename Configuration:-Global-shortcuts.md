@@ -1,3 +1,8 @@
+See [[Keyboard shortcuts]] for a generic introduction.
+
+Note that some key combinations cannot be used because of upstream limitations.
+See also [#349](/kynikos/outspline/issues/349).
+
 ##### [Interfaces.wxgui.GlobalShortcuts.File]
 
 These are the shortcuts for the File main menu.

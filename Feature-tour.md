@@ -3,30 +3,27 @@ Outspline.
 
 ### User input
 
-First an introduction to the ways to interact with the opened databases:
+Each action on the interface can be performed in several alternative ways,
+which can however be grouped into two types: **mouse-driven** and
+**keyboard-driven**.
 
-* The main menu at the top gives access to almost all the actions that can be
-  done. It can be browsed with the mouse, or it can be opened with `F10`. The
-  underlined letters can be used to rapidly select the entries with the
-  keyboard.
-* The tabs in the left and right notebooks have context menus that can be
-  opened with a right click: they mirror specific actions from the main menu.
-* The database tree and the various lists like logs, schedule etc. have their
-  own context menus that can be opened with right clicks.
-* Some actions can be executed through buttons and other controls. The buttons
-  that have an underlined character can be also activated by pressing `Alt`
-  plus the underlined character.
-* Almost every action can be executed with *global* [[Keyboard shortcuts]] that
-  are shown next to the respective items in the main menu, and can be
-  [[customized|Configuration: global shortcuts]].
-* Many actions can also be executed through special *contextual*
-  [[Keyboard shortcuts]], that also allow for easy mouseless navigation; these
-  shortcuts are available depending on what element of the interface is
-  focused, and can be [[customized|Configuration: contextual shortcuts]]. They
-  are disabled by default.
+The mouse-driven usage of the interface should be very familiar to everybody
+and practically identical to any other graphical application:
 
-Throughout this tour, only one of these methods will be used in examples,
-usually the main menu action, for simplicity and conciseness.
+* There is a **main menu** at the top that gives access to almost all the
+  actions that can be done.
+* Some elements of the interface have **context menus** that mirror specific
+  actions from the main menu. These menus can be opened by right-clicking on
+  particular interface elements, such as the tabs in the left and right
+  notebooks, the database tree or various lists like the logs or the schedule.
+* Some actions can however only be executed through buttons and other controls
+  that are found in specific areas of the interface.
+
+For an introduction to keyboard-driven interactions, see
+[[Keyboard shortcuts]].
+
+Throughout this tour, only mouse-driven interactions will be used in the
+examples, for conciseness, most often simply using an entry in the main menu.
 
 ### Creating a new database
 
