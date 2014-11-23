@@ -184,7 +184,7 @@ These are the shortcuts for the View > Logs > Alarms main menu.
 
 ##### [Plugins.wxalarms.GlobalShortcuts]
 
-These is the shortcut for the View main menu.
+This is the shortcut for the View main menu.
 
     show = Ctrl+^
 

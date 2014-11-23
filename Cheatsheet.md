@@ -151,7 +151,7 @@ These are the shortcuts for the View > Logs > Alarms main menu.
     select =
     find =
 
-These is the shortcut for the View main menu.
+This is the shortcut for the View main menu.
 
     show = Ctrl+^
 
