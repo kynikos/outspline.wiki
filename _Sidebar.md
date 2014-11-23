@@ -9,6 +9,7 @@
 * [[Usage]]
   * [[Feature tour]]
   * [[Keyboard shortcuts]]
+    * [[Cheatsheet]]
 * [[Configuration]]
   * [[Tips|Configuration: Tips]]
   * [[Extensions|Configuration: Extensions]]

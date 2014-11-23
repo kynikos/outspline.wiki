@@ -1,6 +1,8 @@
 This page will try to present an overview of the ways to interact with
 Outspline through the keyboard.
 
+See [[Cheatsheet]] for quick reminders.
+
 ### Main menu and global shortcuts
 
 The main menu can always be opened with `F10`; if it is not set to autohide,
