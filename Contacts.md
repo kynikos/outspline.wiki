@@ -4,4 +4,4 @@ question, discuss your ideas, give some feedback.
 * Start a discussion in SourceForge's [forum](http://sourceforge.net/p/outspline/discussion/).
 * Post a message in the [outspline-general](https://sourceforge.net/p/outspline/mailman/) mailing list.
 * Ask a question in the [bug tracker](https://github.com/kynikos/outspline/issues/new).
-* Send an email to `dariogiova``[at]``gmail``[dot]``com`
+* Send an email to `dariogiova``[at]``gmail``[dot]``com`.
