@@ -10,17 +10,29 @@ its root entries can also be accessed with `Alt` plus the respective underlined
 letter. Once opened, it can be navigated with the arrow keys, and the various
 underlined letters can be used to quickly activate the respective entries.
 
-TODO
+Many actions of the main menu are associated to shortcuts that can be accessed
+without the need to open the menu. By default, these shortcuts are all
+executed with `Ctrl` plus optionally `Shift` and another key; they can however
+be customized, see [[Configuration: Global shortcuts]].
 
-Almost every action can be executed with *global* [[keyboard shortcuts]] that
-are shown next to the respective items in the main menu.
+Note that when the text area of an item's editor is focused, all the pending
+changes can be applied with `Ctrl+Enter`, regardless of whether the
+corresponding main menu item has been customized or not. In the same fashion,
+`Ctrl+Shift+Enter` can be used to apply the pending changes of all the open
+editors.
 
-[[global shortcuts|Configuration: Global shortcuts]] correspond to actions in
-the main menu, and are always available.
+### Tab and arrow-key navigation
 
-### Tab navigation
+In order to navigate through the various elements of the interface, `Tab` and
+`Shift+Tab` can be used; if a control that uses `Tab` for other purposes has
+currently focus, `Ctrl+Tab` and `Ctrl+Shift+Tab` will do the same job.
 
-TODO
+Additionally, if the focused control does not use the arrow keys, these can
+be used to navigate through the elements in the interface in a more
+2-dimensional fashion.
+
+Finally, in order to navigate out of the text area in an item's editor, you can
+also press `Esc`.
 
 ### Buttons and other controls
 
@@ -28,38 +40,23 @@ The buttons and the other non-menu controls that are found in the interface
 can often be activated by pressing `Alt` plus the underlined letter in the
 respective label.
 
-### Native behaviour
+Some controls respond natively to particular key presses, most often `Enter`
+or the arrow keys, also in combination with `Ctrl` or `Shift`.
 
-TODO
-
-### Special shortcuts
-
-TODO
-
-Text area:
-* Esc
-* Ctrl+Enter
-* Ctrl+Shift+Enter
-
-* Tab
-* Shift+Tab
-* Ctrl+Tab
-* Ctrl+Shift+Tab
-
-Editor plugins:
-* Enter
-* Space
+The collapsible plugin bars in item editors can be expanded or collapsed with
+`Enter` or `Space`, once they are focused.
 
 ### Contextual shortcuts
 
-TODO
+Many actions can also be executed through special shortcuts that are available
+depending on what element of the interface has focus. Sometimes these shortcuts
+offer easier alternatives to global shortcuts, some other times they are used
+to quickly navigate to particular areas of the interface.
 
-Many actions can also be executed through special *contextual*
-[[keyboard shortcuts]], that also allow for easy mouseless navigation; these
-shortcuts are available depending on what element of the interface is
-focused. Note that they are disabled by default.
+Note that contextual are disabled by default: see
+[[Configuration:-Tips#contextual-keyboard-shortcuts]] to enable them.
 
-[[contextual shortcuts|Configuration: Contextual shortcuts]] are available
-only if certain parts of the interface have focus, and allow easy mouseless
-navigation, besides providing simpler shortcuts as alternatives to the global
-ones. Note that contextual shortcuts are disabled by default.
+Contextual shortcuts can be customized, see
+[[Configuration: Contextual shortcuts]].
+
+***EXPAND***
