@@ -1,6 +1,10 @@
 This installation procedure is mostly useful to create packages for operating
 systems that do not provide a pre-packaged version yet.
 
+Watch this GitHub project or subscribe to the
+[SourceForge](https://sourceforge.net/projects/outspline/) page to receive
+notifications for new releases.
+
 ### Core component
 
 First make sure the [[dependencies]] are satisfied.
