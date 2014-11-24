@@ -1,8 +1,6 @@
 This page will try to present an overview of the ways to interact with
 Outspline through the keyboard.
 
-See [[Cheatsheet]] for quick reminders.
-
 ### Main menu and global shortcuts
 
 The main menu can always be opened with `F10`; if it is not set to autohide,
@@ -12,10 +10,10 @@ underlined letters can be used to quickly activate the respective entries.
 
 Many actions of the main menu are associated to shortcuts that can be accessed
 without the need to open the menu: the key combinations are shown next to the
-various menu entries, and in [[Cheatsheet#global-shortcuts]] you can see a
-summary of their defaults. By default, these shortcuts are all executed with
-`Ctrl` plus optionally `Shift` and another key; they can however be customized,
-see [[Configuration: Global shortcuts]].
+various menu entries, and by default they are all executed with `Ctrl` plus
+optionally `Shift` and another key. [[Table of keyboard shortcuts]] presents a
+summary of the default combinations, and the respective entries in the
+configuration file, for customization.
 
 Note that when the text area of an item's editor is focused, all the pending
 changes can be applied with `Ctrl+Enter`, regardless of whether the
@@ -56,15 +54,13 @@ offer easier alternatives to global shortcuts, some other times they are used
 to quickly navigate to particular areas of the interface.
 
 Note that contextual are disabled by default: see
-[[Configuration:-Tips#contextual-keyboard-shortcuts]] to enable them.
+[[Configuration:-Tips#contextual-keyboard-shortcuts]] to enable them, and
+[[Table of keyboard shortcuts]] for a summary of their default values and
+the respective entries in the configuration file, for customization.
 
-Contextual shortcuts can be customized, see
-[[Configuration: Contextual shortcuts]].
-
-[[Cheatsheet#contextual-shortcuts]] shows a summary of the default contextual
-shortcuts, however there is a group of them which deserves a special mention,
-since they are actually available throughout the whole interface and are used
-to ease the navigation with the keyboard:
+Note that there is a group of contextual shortcuts which deserve a special
+mention, since they are actually available throughout the whole interface and
+are used to ease the navigation with the keyboard:
 
 * `,` sets focus to the database tree in the left notebook.
 * `.` sets focus to the tab currently open in the right notebook, if any.

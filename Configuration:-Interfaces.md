@@ -65,9 +65,8 @@ appear at the top of item editors will be highlighted with the default system
 color when they receive focus. Using a string with the `#000000` format allows
 using a custom color.
 
-`contextual_shortcuts = off`: If set to `on`, contextual [[Keyboard shortcuts]]
-will be available throughout the interface. See
-[[Configuration: Contextual shortcuts]].
+`contextual_shortcuts = off`: If set to `on`, the contextual
+[[keyboard shortcuts]] will be available throughout the interface.
 
 ##### [Interfaces.wxgui.History]
 

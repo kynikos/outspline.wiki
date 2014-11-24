@@ -53,6 +53,9 @@ disable some; note that disabling an addon that is required by another that is
 left enabled will result in Outspline refusing to start and raising a
 dependency error.
 
+Note that the configuration of [[keyboard shortcuts]] is treated separately in
+[[Table of keyboard shortcuts]]
+
 #### Extensions
 
 See [[Configuration: Extensions]].
@@ -60,14 +63,6 @@ See [[Configuration: Extensions]].
 #### Interfaces
 
 See [[Configuration: Interfaces]].
-
-##### Keyboard shortcuts
-
-The *wxgui* interface supports two groups of [[keyboard shortcuts]], whose
-configurations are documented separately:
-
-* [[Configuration: Global shortcuts]]
-* [[Configuration: Contextual shortcuts]]
 
 #### Plugins
 
