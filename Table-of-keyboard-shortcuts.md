@@ -5,35 +5,43 @@ difference between [global](#global-shortcuts) and
 Note that some key combinations cannot be used because of upstream limitations.
 See also [#349](/kynikos/outspline/issues/349).
 
-### Global shortcuts
+### Generic navigation
 
-***TODO***
+The contextual shortcuts below are always available and configurable in the
+`[Interfaces.wxgui.ContextualShortcuts]` section of the configuration file.
 
-##### [Interfaces.wxgui.ContextualShortcuts]
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Go up                | `Up`    | `k`       |                | `up`
+Go down              | `Down`  | `j`       |                | `down`
+Go left              | `Left`  | `h`       |                | `left`
+Go right             | `Right` | `l`       |                | `right`
+Focus the database   |         | `,`       |                | `focus_database`
+Focus the right notebook |     | `.`       |                | `focus_rightnb`
+Focus the logs       |         | `'`       |                | `focus_logs`
 
-These shortcuts are always available.
+### Databases
 
-    up = k
-    down = j
-    left = h
-    right = l
-    focus_database = ,
-    focus_rightnb = .
-    focus_logs = '
+The contextual shortcuts below are available when the left notebook is focused,
+and can be configured in the
+`[Interfaces.wxgui.ContextualShortcuts.LeftNotebook]` section of the
+configuration file.
 
-##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook]
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Cycle through the databases | | `Ctrl+l`       |              | `cycle`
+Cycle through the databases (reverse) | | `Ctrl+h` |          | `cycle_reverse`
+Focus first database |   | `Ctrl+Shift+h`      |              | `focus_first`
+Focus last database  |   | `Ctrl+Shift+l`      |              | `focus_last`
+Show the logs |          | `Shift+'`           |              | `show_logs`
+Save the selected database | | `s`             |              | `save`
+Save all the databases | | `Shift+s`           |              | `save_all`
+Close the selected database | | `w`            |              | `close`
+Close all the databases | | `Shift+w`          |              | `close_all`
 
-These shortcuts are available when the left notebook is focused.
+***WORK IN PROGRESS...***
 
-    cycle = Ctrl+l
-    cycle_reverse = Ctrl+h
-    focus_first = Ctrl+Shift+h
-    focus_last = Ctrl+Shift+l
-    show_logs = Shift+'
-    save = s
-    save_all = Shift+s
-    close = w
-    close_all = Shift+w
+### Contextual shortcuts
 
 ##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Database]
 
@@ -152,9 +160,9 @@ in the right notebook is focused.
     focus = n
     toggle = Shift+n
 
-### Contextual shortcuts
 
-***TODO***
+
+### Global shortcuts
 
 ##### [Interfaces.wxgui.GlobalShortcuts.File]
 
