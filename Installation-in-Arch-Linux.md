@@ -10,8 +10,9 @@ The AUR pages for the various components are:
 * [outspline-experimental](https://aur.archlinux.org/packages/outspline-experimental)
 * [outspline-development](https://aur.archlinux.org/packages/outspline-development)
 
-There are also some [optional dependencies](#optional-dependencies) from the
-official repositories that add some functionality.
+It is also recommended to install the
+[optional dependencies](#optional-dependencies) from the official repositories
+to add some useful features.
 
 ### AUR helper
 
@@ -30,7 +31,7 @@ Similarly, to install an additional component:
 To build and install Outspline manually, first change directory to a safe
 workspace:
 
-    $ cd Desktop
+    $ cd ~/Desktop
 
 Then download the required package from the AUR:
 
@@ -41,7 +42,7 @@ Now extract the package and access its contents:
     $ tar xzf outspline.tar.gz
     $ cd outspline
 
-Finally install the application:
+Finally build and install the application:
 
     $ makepkg -si
 
@@ -56,6 +57,9 @@ See [Arch User Repository](https://wiki.archlinux.org/index.php/Arch_User_Reposi
 for more information.
 
 ### Optional dependencies
+
+These dependencies are present in Arch's official repositories, and thus will
+not need to be built, but just downloaded and installed with *pacman*.
 
 To prevent opening multiple instances with the same configuration file you will
 need [python2-dbus](https://www.archlinux.org/packages/python2-dbus/) and
