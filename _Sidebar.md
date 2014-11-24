@@ -12,6 +12,7 @@
     * [[Table of keyboard shortcuts]]
 * [[Configuration]]
   * [[Tips|Configuration: Tips]]
+  * [[Core|Configuration: Core]]
   * [[Extensions|Configuration: Extensions]]
   * [[Interfaces|Configuration: Interfaces]]
   * [[Plugins|Configuration: Plugins]]
