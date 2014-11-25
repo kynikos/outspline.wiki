@@ -39,130 +39,166 @@ Save all the databases | | `Shift+s`           |              | `save_all`
 Close the selected database | | `w`            |              | `close`
 Close all the databases | | `Shift+w`          |              | `close_all`
 
-***WORK IN PROGRESS...***
+The contextual shortcuts below are available when the database tree selected in
+the left notebook is focused, and can be configured in the
+`[Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Database]` section of the
+configuration file.
 
-### Contextual shortcuts
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Expand focused item |    | `l`                 |             | `expand`
+Collapse focused item |  | `h`                 |             | `collapse`
+Select focused item |    | `a`                 |             | `select`
+Unselect focused item |  | `Shift+a`           |             | `unselect`
+Undo one change in the history | | `u`         |             | `undo`
+Redo one change in the history | | `r`         |             | `redo`
+Create an item below the selected one | | `i`  |             | `create_sibling`
+Create an item as a child of the selected one | | `Shift+i` | | `create_child`
+Swap selected item with the sibling above | | `m` |          | `move_up`
+Swap selected item with the sibling below | | `n` |          | `move_down`
+Move selected item as a sibling of its parent | | `p` |      | `move_to_parent`
+Edit selected items |    | `e`                 |             | `edit`
+Delete selected items |  | `d`                 |             | `delete`
 
-##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Database]
+The contextual shortcuts below are available when the database tree selected in
+the left notebook is focused, and can be configured in the
+`[Plugins.wxcopypaste.ContextualShortcuts]` section of the configuration file.
 
-These shortcuts are available when the database tree in the left notebook is
-focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Cut the selected items | | `x`                 |               | `cut`
+Copy the selected items | | `c`                |               | `copy`
+Paste the copied items as siblings of the selected item | | `v` | | `paste_siblings`
+Paste the copied items as children of the selected item | | `Shift+v` | | `paste_children`
 
-    expand = l
-    collapse = h
-    select = a
-    unselect = Shift+a
-    undo = u
-    redo = r
-    create_sibling = i
-    create_child = Shift+i
-    move_up = m
-    move_down = n
-    move_to_parent = p
-    edit = e
-    delete = d
+### Logs
 
-##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs]
+The contextual shortcuts below are available when the logs in the left notebook
+are focused, and can be configured in the
+`[Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs]` section of the
+configuration file.
 
-These shortcuts are available when the logs in the left notebook are focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Select the next log |    | `Ctrl+j`            |              | `cycle`
+Select the previous log | | `Ctrl+k`           |              | `cycle_reverse`
 
-    cycle = Ctrl+j
-    cycle_reverse = Ctrl+k
+#### Items history
 
-##### [Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs.History]
+The contextual shortcuts below are available when the items history log in the
+left notebook is selected and focused, and can be configured in the
+`[Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs.History]` section of
+the configuration file.
 
-These shortcuts are available when the history log in the left notebook is
-focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Undo one change |        | `u`                 |               | `undo`
+Redo one change |        | `r`                 |               | `redo`
 
-    undo = u
-    redo = r
+#### Alarms
 
-##### [Interfaces.wxgui.ContextualShortcuts.RightNotebook]
+The contextual shortcuts below are available when the alarms log in the left
+notebook is selected and focused, and can be configured in the
+`[Plugins.wxalarmslog.ContextualShortcuts]` section of the configuration file.
 
-These shortcuts are available when the right notebook is focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Find selected alarm in the database tree | | `f` |             | `find`
 
-    cycle = Ctrl+l
-    cycle_reverse = Ctrl+h
-    focus_first = Ctrl+Shift+h
-    focus_last = Ctrl+Shift+l
-    close = w
+### Right notebook
 
-##### [Interfaces.wxgui.ContextualShortcuts.RightNotebook.Editor]
+The contextual shortcuts below are available when the right notebook is
+focused, and can be configured in the
+`[Interfaces.wxgui.ContextualShortcuts.RightNotebook]` section of the
+configuration file.
 
-These shortcuts are available when an item editor in the right notebook is
-focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Cycle through the tabs | | `Ctrl+l`            |              | `cycle`
+Cycle through the tabs (reverse) | | `Ctrl+h`  |              | `cycle_reverse`
+Select the leftmost tab | | `Ctrl+Shift+h`     |              | `focus_first`
+Select the rightmost tab | | `Ctrl+Shift+l`    |              | `focus_last`
+Close the selected tab | | `w`                 |              | `close`
 
-    apply = a
-    find = f
-    focus_text = t
+#### Item editors
 
-##### [Plugins.wxcopypaste.ContextualShortcuts]
+The contextual shortcuts below are available when an item editor tab in the
+right notebook is selected and focused, and can be configured in the
+`[Interfaces.wxgui.ContextualShortcuts.RightNotebook.Editor]` section of the
+configuration file.
 
-These shortcuts are available when the database tree in the left notebook is
-focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Apply the changes |      | `a`                 |               | `apply`
+Find the edited item in the database tree | | `f` |            | `find`
+Set focus on the text area | | `t`             |               | `focus_text`
 
-    cut = x
-    copy = c
-    paste_siblings = v
-    paste_children = Shift+v
+##### Scheduler plugin
 
-##### [Plugins.wxdbsearch.ContextualShortcuts]
+The contextual shortcuts below are available when the scheduler plugin in an
+item editor tab in the right notebook is selected and focused, and can be
+configured in the
+`[Plugins.wxscheduler.ContextualShortcuts]` section of the configuration file.
 
-These shortcuts are available when a search tab in the right notebook is
-focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Set focus on the scheduler panel | | `r`       |               | `focus`
+Expand/collapse the scheduler panel | | `Shift+r` |            | `toggle`
 
-    search = s
-    find = f
-    edit = e
+##### Links manager plugin
 
-##### [Plugins.wxscheduler.ContextualShortcuts]
+The contextual shortcuts below are available when the links manager plugin in
+an item editor tab in the right notebook is selected and focused, and can be
+configured in the
+`[Plugins.wxlinks.ContextualShortcuts]` section of the configuration file.
 
-These shortcuts are available when the scheduler plugin in an item editor in
-the right notebook is focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Set focus on the links manager panel | | `n`   |               | `focus`
+Expand/collapse the links manager panel | | `Shift+n` |        | `toggle`
 
-    focus = r
-    toggle = Shift+r
+#### Database search
 
-##### [Plugins.wxalarmslog.ContextualShortcuts]
+The contextual shortcuts below are available when a search tab in the right
+notebook is selected and focused, and can be configured in the
+`[Plugins.wxdbsearch.ContextualShortcuts]` section of the configuration file.
 
-These shortcuts are available when the alarms log in the left notebook is
-focused.
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Start the search |       | `s`                 |               | `search`
+Find in the database tree the selected items in the search results | | `f` | | `find`
+Edit the selected items in the search results | | `e` |         | `edit`
 
-    find = f
+#### Schedule
 
-##### [Plugins.wxtasklist.ContextualShortcuts]
+The contextual shortcuts below are available when the schedule tab in the right
+notebook is selected and focused, and can be configured in the
+`[Plugins.wxtasklist.ContextualShortcuts]` section of the configuration file.
 
-These shortcuts are available when the schedule tab in the right notebook is
-focused.
-
-    prev_page = Shift+h
-    next_page = Shift+l
-    apply = a
-    set = Shift+a
-    reset = r
-    autoscroll = u
-    toggle_autoscroll = Shift+u
-    find = f
-    edit = e
-    snooze = s
-    snooze_all = Shift+s
-    dismiss = d
-    dismiss_all = Shift+d
-    toggle_navigator = n
-    toggle_gaps = g
-    toggle_overlappings = o
-
-##### [Plugins.wxlinks.ContextualShortcuts]
-
-These shortcuts are available when the links manager plugin in an item editor
-in the right notebook is focused.
-
-    focus = n
-    toggle = Shift+n
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+View previous time interval | | `Shift+h`      |        | `prev_page`
+View next time interval | | `Shift+l`          |        | `next_page`
+Apply the filters |      | `a`                 |        | `apply`
+Apply and store the filters | | `Shift+a`      |        | `set`
+Reset the filters |      | `r`                 |        | `reset`
+Scroll to the first ongoing item | | `u`       |        | `autoscroll`
+Toggle automatic scroll to ongoing item | | `Shift+u` | | `toggle_autoscroll`
+Find in the database tree the selected items in the view | | `f` | | `find`
+Edit the selected items in the view | | `e`    |        | `edit`
+Snooze the selected alarms in the view | | `s` |        | `snooze`
+Snooze all the active alarms | | `Shift+s`     |        | `snooze_all`
+Dismiss the selected alarms in the view | | `d` |       | `dismiss`
+Dismiss all the active alarms | | `Shift+d`    |        | `dismiss_all`
+Show/hide the navigator bar | | `n`            |        | `toggle_navigator`
+Show/hide unallocated time in the view | | `g` |        | `toggle_gaps`
+Show/hide shared time intervals in the view | | `o` |   | `toggle_overlappings`
 
 
 
 ### Global shortcuts
+
+***WORK IN PROGRESS...***
 
 ##### [Interfaces.wxgui.GlobalShortcuts.File]
 
