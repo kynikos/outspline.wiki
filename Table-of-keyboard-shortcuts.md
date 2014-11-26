@@ -7,20 +7,27 @@ See also [#349](/kynikos/outspline/issues/349).
 
 ### Generic navigation
 
+The global shortcuts below are configurable in the
+`[Interfaces.wxgui.GlobalShortcuts.File]` section of the configuration file.
+
 The contextual shortcuts below are always available and configurable in the
 `[Interfaces.wxgui.ContextualShortcuts]` section of the configuration file.
 
 Action | Global shortcut | Contextual shortcut | Global option | Contextual option
 -------|-----------------|---------------------|---------------|------------------
-Go up                | `Up`    | `k`       |                | `up`
-Go down              | `Down`  | `j`       |                | `down`
-Go left              | `Left`  | `h`       |                | `left`
-Go right             | `Right` | `l`       |                | `right`
-Focus the database   |         | `,`       |                | `focus_database`
-Focus the right notebook |     | `.`       |                | `focus_rightnb`
-Focus the logs       |         | `'`       |                | `focus_logs`
+Go up                | `Up`    | `k`           |             | `up`
+Go down              | `Down`  | `j`           |             | `down`
+Go left              | `Left`  | `h`           |             | `left`
+Go right             | `Right` | `l`           |             | `right`
+Focus the database   |         | `,`           |             | `focus_database`
+Focus the right notebook |     | `.`           |             | `focus_rightnb`
+Focus the logs       |         | `'`           |             | `focus_logs`
+Exit the application | `Ctrl+q` |              | `exit`      |
 
 ### Databases
+
+The global shortcuts below are configurable in the
+`[Interfaces.wxgui.GlobalShortcuts.File]` section of the configuration file.
 
 The contextual shortcuts below are available when the left notebook is focused,
 and can be configured in the
@@ -34,10 +41,13 @@ Cycle through the databases (reverse) | | `Ctrl+h` |          | `cycle_reverse`
 Focus first database |   | `Ctrl+Shift+h`      |              | `focus_first`
 Focus last database  |   | `Ctrl+Shift+l`      |              | `focus_last`
 Show the logs |          | `Shift+'`           |              | `show_logs`
-Save the selected database | | `s`             |              | `save`
-Save all the databases | | `Shift+s`           |              | `save_all`
-Close the selected database | | `w`            |              | `close`
-Close all the databases | | `Shift+w`          |              | `close_all`
+Create a new database | `Ctrl+Shift+n` |       | `new_database` |
+Open a database | `Ctrl+o` |                   | `open_database` |
+Save the selected database | `Ctrl+s` | `s`    | `save_database` | `save`
+Save all the databases | `Ctrl+Shift+s` | `Shift+s` | `save_all_databases` | `save_all`
+Open the properties of the selected database | | | `properties` |
+Close the selected database | `Ctrl+Shift+w` | `w` | `close_database` | `close`
+Close all the databases | | `Shift+w`     | `close_all_databases` | `close_all`
 
 The contextual shortcuts below are available when the database tree selected in
 the left notebook is focused, and can be configured in the
@@ -200,18 +210,8 @@ Show/hide shared time intervals in the view | | `o` |   | `toggle_overlappings`
 
 ***WORK IN PROGRESS...***
 
-##### [Interfaces.wxgui.GlobalShortcuts.File]
-
-These are the shortcuts for the File main menu.
-
-    new_database = Ctrl+Shift+n
-    open_database = Ctrl+o
-    save_database = Ctrl+s
-    save_all_databases = Ctrl+Shift+s
-    properties =
-    close_database = Ctrl+Shift+w
-    close_all_databases =
-    exit = Ctrl+q
+Mention F10 for the menus
+Mention Ctrl+(Shift+)Enter for the text area
 
 ##### [Interfaces.wxgui.GlobalShortcuts.Database]
 
