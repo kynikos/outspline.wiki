@@ -40,6 +40,14 @@ Action | Global shortcut | Contextual shortcut | Global option | Contextual opti
 -------|-----------------|---------------------|---------------|------------------
 Minimize to tray icon | `Ctrl+Shift+q` |       | `minimize`    |
 
+The global shortcuts below are for commands in the *View* menu and are
+configurable in the `[Plugins.wxalarms.GlobalShortcuts]` section of the
+configuration file.
+
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Show the alarms window | `Ctrl+^` |            | `show`        |
+
 ### Databases
 
 The global shortcuts below are for commands in the *File* menu and are
@@ -110,6 +118,10 @@ Paste the copied items as children of the selected item | `Ctrl+Shift+b` | `Shif
 
 ### Logs
 
+The global shortcuts below are for commands in the *View* menu and are
+configurable in the `[Interfaces.wxgui.GlobalShortcuts.View.Logs]` section of
+the configuration file.
+
 The contextual shortcuts below are available when the logs in the left notebook
 are focused, and can be configured in the
 `[Interfaces.wxgui.ContextualShortcuts.LeftNotebook.Logs]` section of the
@@ -117,10 +129,12 @@ configuration file.
 
 Action | Global shortcut | Contextual shortcut | Global option | Contextual option
 -------|-----------------|---------------------|---------------|------------------
-Select the next log     | | `Ctrl+j`           |              | `cycle`
-Select the previous log | | `Ctrl+k`           |              | `cycle_reverse`
+Show/hide the logs      | `Ctrl+F9` |          | `show`          |
+Set focus on the logs   | `Ctrl+F8` |          | `focus`         |
+Select the next log     | `F9`      | `Ctrl+j` | `cycle`         | `cycle`
+Select the previous log | `F8`      | `Ctrl+k` | `cycle_reverse` | `cycle_reverse`
 
-#### Items history
+#### Items history log
 
 The global shortcuts below are for commands in the *Database* menu and are
 configurable in the `[Interfaces.wxgui.GlobalShortcuts.Database]` section of
@@ -138,7 +152,19 @@ Redo one change | `Ctrl+Shift+y` [2] | `r`     | `redo`        | `redo`
 
 [1],[2]: Duplicated in [#Databases](#databases).
 
-#### Alarms
+The global shortcuts below are for commands in the *View* menu and are
+configurable in the `[Interfaces.wxgui.GlobalShortcuts.View.Logs.Items]`
+section of the configuration file.
+
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Select the items history log | |               | `select`      |
+
+#### Alarms log
+
+The global shortcuts below are for commands in the *View* menu and are
+configurable in the `[Plugins.wxalarmslog.GlobalShortcuts]` section of
+the configuration file.
 
 The contextual shortcuts below are available when the alarms log in the left
 notebook is selected and focused, and can be configured in the
@@ -146,7 +172,8 @@ notebook is selected and focused, and can be configured in the
 
 Action | Global shortcut | Contextual shortcut | Global option | Contextual option
 -------|-----------------|---------------------|---------------|------------------
-Find selected alarm in the database tree | | `f` |             | `find`
+Select the alarms log                    | |     | `select`    |
+Find selected alarm in the database tree | | `f` | `find`      | `find`
 
 ### Right notebook
 
@@ -179,7 +206,6 @@ Action | Global shortcut | Contextual shortcut | Global option | Contextual opti
 Apply the changes in the selected editor  | `Ctrl+Enter` [3]       | `a` | `apply`      | `apply`
 Apply the changes in all the editors      | `Ctrl+Shift+Enter` [4] |     | `apply_all`  |
 Find the edited item in the database tree | `Ctrl+Shift+f`         | `f` | `find`       | `find`
-Set focus on the text area                |                        | `t` |              | `focus_text`
 Select all text                           | `Ctrl+a`               |     | `select_all` |
 Cut selected text                         | `Ctrl+x`               |     | `cut`        |
 Copy selected text                        | `Ctrl+c`               |     | `copy`       |
@@ -196,7 +222,24 @@ Action | Global shortcut | Contextual shortcut | Global option | Contextual opti
 Undo the last change in the text area        | `Ctrl+z` | | `undo` |
 Redo the next undone change in the text area | `Ctrl+y` | | `redo` |
 
+The global shortcuts below are for commands in the *View* menu and are
+configurable in the `[Interfaces.wxgui.GlobalShortcuts.View.Editors]` section
+of the configuration file.
+
+The contextual shortcuts below are available when an item editor tab in the
+right notebook is selected and focused, and can be configured in the
+`[Interfaces.wxgui.ContextualShortcuts.RightNotebook.Editor]` section of the
+configuration file.
+
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+Set focus on the text area | `F6` | `t`        | `focus_text_area` | `focus_text`
+
 ##### Scheduler plugin
+
+The global shortcuts below are for commands in the *View* menu and are
+configurable in the `[Plugins.wxscheduler.GlobalShortcuts]` section of the
+configuration file.
 
 The contextual shortcuts below are available when the scheduler plugin in an
 item editor tab in the right notebook is selected and focused, and can be
@@ -205,10 +248,14 @@ configured in the
 
 Action | Global shortcut | Contextual shortcut | Global option | Contextual option
 -------|-----------------|---------------------|---------------|------------------
-Set focus on the scheduler panel    | | `r`       |            | `focus`
-Expand/collapse the scheduler panel | | `Shift+r` |            | `toggle`
+Set focus on the scheduler panel    |           | `r`       | `focus`  | `focus`
+Expand/collapse the scheduler panel | `Ctrl+@`  | `Shift+r` | `toggle` | `toggle`
 
 ##### Links manager plugin
+
+The global shortcuts below are for commands in the *View* menu and are
+configurable in the `[Plugins.wxlinks.GlobalShortcuts]` section of the
+configuration file.
 
 The contextual shortcuts below are available when the links manager plugin in
 an item editor tab in the right notebook is selected and focused, and can be
@@ -216,9 +263,9 @@ configured in the
 `[Plugins.wxlinks.ContextualShortcuts]` section of the configuration file.
 
 Action | Global shortcut | Contextual shortcut | Global option | Contextual option
--------|-----------------|---------------------|---------------|------------------
-Set focus on the links manager panel    | | `n`       |        | `focus`
-Expand/collapse the links manager panel | | `Shift+n` |        | `toggle`
+-------|-----------------|---------------------|---------------|--------------------
+Set focus on the links manager panel    |          | `n`       | `focus`  | `focus`
+Expand/collapse the links manager panel | `Ctrl+~` | `Shift+n` | `toggle` | `toggle`
 
 #### Database search
 
@@ -251,9 +298,6 @@ Action | Global shortcut | Contextual shortcut | Global option | Contextual opti
 -------|-----------------|---------------------|---------------|------------------
 Scroll to the first ongoing item | `Ctrl+;` | `u` | `scroll_to_ongoing` | `autoscroll`
 Toggle automatic scroll to ongoing item | | `Shift+u` |        | `toggle_autoscroll`
-Show/hide the navigator bar             | | `n`       |        | `toggle_navigator`
-Show/hide unallocated time in the view  | | `g`       |        | `toggle_gaps`
-Show/hide shared time intervals in the view | | `o`   |        | `toggle_overlappings`
 
 The global shortcuts below are for commands in the *Schedule* menu and are
 configurable in the `[Plugins.wxtasklist.GlobalShortcuts.Items]` section of the
@@ -288,9 +332,23 @@ Apply the filters           |          | `a`            | `apply`    | `apply`
 Apply and store the filters |          | `Shift+a`      | `set`      | `set`
 Reset the filters           | `Ctrl+r` | `r`            | `reset`    | `reset`
 
+The global shortcuts below are for commands in the *Schedule* menu and are
+configurable in the `[Plugins.wxtasklist.GlobalShortcuts.View]` section of
+the configuration file.
+
+The contextual shortcuts below are available when the schedule tab in the right
+notebook is selected and focused, and can be configured in the
+`[Plugins.wxtasklist.ContextualShortcuts]` section of the configuration file.
+
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|--------------------------------------------
+Show/hide the schedule                      | `Ctrl+F11` |     | `show`                |
+Set focus on the schedule                   |            |     | `focus`               |
+Show/hide the navigator bar                 | `F11`      | `n` | `show_navigator`      | `toggle_navigator`
+Show/hide unallocated time in the view      | `Ctrl+<`   | `g` | `toggle_gaps`         | `toggle_gaps`
+Show/hide shared time intervals in the view | `Ctrl+>`   | `o` | `toggle_overlappings` | `toggle_overlappings`
 
 
-### Global shortcuts
 
 ***WORK IN PROGRESS...***
 
@@ -312,21 +370,6 @@ These are the shortcuts for the View > Databases main menu.
     focus_9 =
     focus_last = Ctrl+5
 
-##### [Interfaces.wxgui.GlobalShortcuts.View.Logs]
-
-These are the shortcuts for the View > Logs main menu.
-
-    show = Ctrl+F9
-    cycle = F9
-    cycle_reverse = F8
-    focus = Ctrl+F8
-
-##### [Interfaces.wxgui.GlobalShortcuts.View.Logs.Items]
-
-These are the shortcuts for the View > Logs > Items main menu.
-
-    select =
-
 ##### [Interfaces.wxgui.GlobalShortcuts.View.RightNotebook]
 
 These are the shortcuts for the View > Right notebook main menu.
@@ -345,46 +388,3 @@ These are the shortcuts for the View > Right notebook main menu.
     focus_9 =
     focus_last = Ctrl+0
     close = Ctrl+w
-
-##### [Interfaces.wxgui.GlobalShortcuts.View.Editors]
-
-These are the shortcuts for the View > Editor main menu.
-
-    focus_text_area = F6
-
-##### [Plugins.wxscheduler.GlobalShortcuts]
-
-These are the shortcuts for the View > Editor > Scheduler main menu.
-
-    focus =
-    toggle = Ctrl+@
-
-##### [Plugins.wxtasklist.GlobalShortcuts.View]
-
-These are the shortcuts for the View > Schedule main menu.
-
-    show = Ctrl+F11
-    focus =
-    show_navigator = F11
-    toggle_gaps = Ctrl+<
-    toggle_overlappings = Ctrl+>
-
-##### [Plugins.wxalarmslog.GlobalShortcuts]
-
-These are the shortcuts for the View > Logs > Alarms main menu.
-
-    select =
-    find =
-
-##### [Plugins.wxalarms.GlobalShortcuts]
-
-This is the shortcut for the View main menu.
-
-    show = Ctrl+^
-
-##### [Plugins.wxlinks.GlobalShortcuts]
-
-These are the shortcuts for the View > Editor > Links manager main menu.
-
-    focus =
-    toggle = Ctrl+~
