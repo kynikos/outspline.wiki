@@ -2,6 +2,12 @@ See [[Keyboard shortcuts]] for more generic shortcuts and to understand the
 difference between [global](#global-shortcuts) and
 [contextual](#contextual-shortcuts) shortcuts.
 
+Here is a description of the fields of the tables in this page:
+
+Action | Global shortcut | Contextual shortcut | Global option | Contextual option
+-------|-----------------|---------------------|---------------|------------------
+A description of the shortcut action | The global key combination; an empty cell means that no global combination is available | The contextual key combination; an empty cell means that no contextual combination is available | The option in the configuration file to customize the global shortcut; an empty cell means that a shortcut is not available for the action, or it is not configurable | The option in the configuration file to customize the contextual shortcut; an empty cell means that a shortcut is not available for the action, or it is not configurable
+
 Note that some key combinations cannot be used because of upstream limitations.
 See also [#349](/kynikos/outspline/issues/349).
 
