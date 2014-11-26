@@ -53,7 +53,7 @@ depending on what element of the interface has focus. Sometimes these shortcuts
 offer easier alternatives to global shortcuts, some other times they are used
 to quickly navigate to particular areas of the interface.
 
-Note that contextual are disabled by default: see
+Note that contextual shortcuts are disabled by default: see
 [[Configuration:-Tips#contextual-keyboard-shortcuts]] to enable them, and
 [[Table of keyboard shortcuts]] for a summary of their default values and
 the respective entries in the configuration file, for customization.
