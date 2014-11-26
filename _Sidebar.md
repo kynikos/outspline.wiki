@@ -2,10 +2,10 @@
 
 * [[Home]]
 * [[Getting started]]
-  * [[Dependencies]]
   * [[Installation in Arch Linux]]
   * [[Manual installation]]
   * [[Development environment]]
+  * [[Dependencies]]
 * [[Usage]]
   * [[Feature tour]]
   * [[Keyboard shortcuts]]
