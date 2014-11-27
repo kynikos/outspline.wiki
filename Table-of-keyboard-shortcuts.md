@@ -118,7 +118,7 @@ Swap selected item with the sibling above     | `Ctrl+Shift+u` | `m`       | `mo
 Swap selected item with the sibling below     | `Ctrl+Shift+d` | `n`       | `move_down`    | `move_down`
 Move selected item as a sibling of its parent | `Ctrl+Shift+p` | `p`     | `move_to_parent` | `move_to_parent`
 Edit selected items                           | `Ctrl+e`       | `e`       | `edit`         | `edit`
-Delete selected items                         | `Ctrl+Delete`  | `d`       | `delete`       | `delete`
+Delete selected items                         | `Ctrl+d`       | `d`       | `delete`       | `delete`
 
 [1],[2]: Duplicated in [#Items history](#items-history).
 
