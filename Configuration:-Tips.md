@@ -90,6 +90,15 @@ options under the `[Plugins.wxtasklist.Formats]` section.
 See [[Configuration:-Plugins#pluginswxtasklistformats]] for further
 information.
 
+#### Maximum number of events
+
+The number of events that can be shown in the schedule is limited by the
+`maximum_items` option under the `[Plugins.wxtasklist]` section. The default
+value is very conservative to accommodate slower CPUs: you may be able to
+extend this limit without any noticeable performance loss.
+
+See [[Configuration:-Plugins#pluginswxtasklist]] for further information.
+
 ### Insert Tab characters in the text editor
 
 By default, pressing `Tab` in an item's text editor will cycle to the next
@@ -100,3 +109,9 @@ setting `text_process_tab = yes` under the `[Interfaces.wxgui]` section.
 text area.
 
 See [[Configuration:-Interfaces#interfaceswxgui]] for further information.
+
+### Logs limits
+
+The maximum number of items shown in the logs can be customized, see
+[[Configuration:-Core#history]] and
+[[Configuration:-Extensions#extensionsorganism_alarms]].
