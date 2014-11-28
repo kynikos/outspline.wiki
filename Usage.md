@@ -17,7 +17,7 @@ Outspline can be executed from the command line with:
 
     $ outspline
 
-This is the also command used by the icon in the applications menu.
+This is also the command used by the icon in the applications menu.
 
 By default, Outspline uses a [[configuration]] file located in
 `~/.config/outspline/outspline.conf`; if it does not exist, it creates it with

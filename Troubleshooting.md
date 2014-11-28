@@ -13,7 +13,7 @@ If this does not help, try to use a default configuration file with:
 If in this case Outspline starts, the problem is in your normal configuration
 file.
 
-If you can't fix your problem please ask for help in the forum or the mailing
+If you cannot fix your problem please ask for help in the forum or the mailing
 list (see [[Contacts]] for the links), and be prepared to attach the following
 details:
 

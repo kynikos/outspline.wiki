@@ -66,7 +66,7 @@ above the text area: to access them, expand the respective bar by clicking on
 it or highlighting it with `Tab` and pressing `Enter` or `Space`.
 
 Now edit the item's text, also adding a second line of text, then apply the
-changes, use the dedicated menu action. You will see that the item label in
+changes, using the dedicated menu action. You will see that the item label in
 the database tree is updated, also adding a "+" icon next to it: this icon
 indicates that the item has multiline text.
 
@@ -119,7 +119,7 @@ menu.
 At the top you will see the navigator bar: this lets you set the filters to
 choose the time interval to be displayed. Try to change the filters so that
 a number of events are shown in the list. After changing some values in the
-filter, click on the "Apply" to see the effect.
+filter, click on the "Apply" button to see the effect.
 
 [[feature_tour/schedule-0.8.1.png]]
 
@@ -157,17 +157,17 @@ overlappings (time intervals that are used by two or more events), in red.
 
 ### Alarms
 
-Try now to set an item's even so that an alarm will be activated in the next
+Try now to set an item's event so that an alarm will be activated in the next
 minute. Once activated, you should have seen a notification appear, and the
 tray icon should have started blinking (if the correct plugins are installed
 and enabled). In order to stop the tray icon from blinking, left-click on it
 once.
 
 In Outspline's window, you will see that the schedule notebook tab's label
-displays the number of active alarms: this the total number, regardless of the
-set time interval in the navigator.
+displays the number of active alarms: this is the total number, regardless of
+now many alarms actually fall within the time interval set in the navigator.
 
-When an alarm is activated, it will be shown in the list with an amber font.
+When an alarm is activated, it will be shown in the list with an amber color.
 
 [[feature_tour/schedule_alarm-0.8.1.png]]
 
@@ -202,7 +202,8 @@ the action will be added to the alarms log, which is identified by a bell icon.
 [[feature_tour/alarms_log-0.8.1.png]]
 
 Note that action on alarms are treated separately from the other database
-actions, so undoing the last database action will not restore any closed
-alarms. Nonetheless, it is easy to find the item associated to an alarm in the
-log by right-clicking on it or using the keyboard shortcut shown next to the
-same action under the "View > Logs > Alarms > Find in database" menu.
+actions, so undoing actions in the normal database history will never restore
+any closed alarms. Nonetheless, it is easy to find the item associated to an
+alarm in the log by right-clicking on it or using the keyboard shortcut shown
+next to the same action under the "View > Logs > Alarms > Find in database"
+menu.
