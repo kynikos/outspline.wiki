@@ -15,16 +15,16 @@ Change directory to a safe workspace:
 
 Now download the main Outspline component: navigate to
 https://sourceforge.net/projects/outspline/files/main/ for a list of the
-released versions. For example, for the 0.8.1 version:
+released versions. For example, for the 0.8.2 version:
 
-    $ curl -LO http://downloads.sourceforge.net/project/outspline/main/outspline-0.8.1.tar.bz2
+    $ curl -LO http://downloads.sourceforge.net/project/outspline/main/outspline-0.8.2.tar.bz2
 
 The main component already includes the Organism addons.
 
 Extract the archive and change into the extracted directory:
 
-    $ tar xjf outspline-0.8.1.tar.bz2
-    $ cd outspline-0.8.1
+    $ tar xjf outspline-0.8.2.tar.bz2
+    $ cd outspline-0.8.2
 
 Now run the `setup.py` script with root privileges:
 
@@ -46,11 +46,11 @@ Navigate to https://sourceforge.net/projects/outspline/files/ for a
 list of the available components and versions.
 
 When installing additional components, the procedure is similar as for the
-[core component](#core-component). For example, for outspline-extra 0.8.1:
+[core component](#core-component). For example, for outspline-extra 0.8.2:
 
-    $ curl -LO http://downloads.sourceforge.net/project/outspline/extra/outspline-extra-0.8.1.tar.bz2
-    $ tar xjf outspline-extra-0.8.1.tar.bz2
-    $ cd outspline-extra-0.8.1
+    $ curl -LO http://downloads.sourceforge.net/project/outspline/extra/outspline-extra-0.8.2.tar.bz2
+    $ tar xjf outspline-extra-0.8.2.tar.bz2
+    $ cd outspline-extra-0.8.2
     $ sudo python2 setup.py install --optimize=1
 
 **Note:** when creating a package for a particular package manager, the above
