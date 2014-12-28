@@ -46,11 +46,11 @@ Navigate to https://sourceforge.net/projects/outspline/files/ for a
 list of the available components and versions.
 
 When installing additional components, the procedure is similar as for the
-[core component](#core-component). For example, for outspline-extra 0.8.2:
+[core component](#core-component). For example, for outspline-extra 0.8.1:
 
-    $ curl -LO http://downloads.sourceforge.net/project/outspline/extra/outspline-extra-0.8.2.tar.bz2
-    $ tar xjf outspline-extra-0.8.2.tar.bz2
-    $ cd outspline-extra-0.8.2
+    $ curl -LO http://downloads.sourceforge.net/project/outspline/extra/outspline-extra-0.8.1.tar.bz2
+    $ tar xjf outspline-extra-0.8.1.tar.bz2
+    $ cd outspline-extra-0.8.1
     $ sudo python2 setup.py install --optimize=1
 
 **Note:** when creating a package for a particular package manager, the above
