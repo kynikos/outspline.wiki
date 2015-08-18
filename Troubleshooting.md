@@ -1,3 +1,9 @@
+### I can't install Outspline
+
+You might have run into
+[issue #373](https://github.com/kynikos/outspline/issues/373), see there for
+details, or ask for further assistance.
+
 ### Outspline does not start!
 
 Open a terminal and try to run Outspline with:
