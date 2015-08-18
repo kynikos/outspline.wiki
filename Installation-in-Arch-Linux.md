@@ -35,7 +35,7 @@ workspace:
 
 Then download the required package from the AUR:
 
-    $ curl -LO https://aur.archlinux.org/packages/ou/outspline/outspline.tar.gz
+    $ curl -LO https://aur.archlinux.org/cgit/aur.git/snapshot/outspline.tar.gz
 
 Now extract the package and access its contents:
 
@@ -48,7 +48,7 @@ Finally build and install the application:
 
 To install additional components, the procedure is of course the same:
 
-    $ curl -LO https://aur.archlinux.org/packages/ou/outspline-extra/outspline-extra.tar.gz
+    $ curl -LO https://aur.archlinux.org/cgit/aur.git/snapshot/outspline-extra.tar.gz
     $ tar xzf outspline-extra.tar.gz
     $ cd outspline-extra
     $ makepkg -si
