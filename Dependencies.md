@@ -15,3 +15,7 @@ Optionally, installing the following libraries will enable some features:
   * [libnotify](http://library.gnome.org/devel/notification-spec/)
   * [Python 2 bindings for GObject](https://live.gnome.org/PyGObject)
     (python2-gobject)
+  
+  You will also need a notification server: desktop environments such as GNOME
+  or KDE already have their own, but more customized installations may require
+  installing a server manually.
