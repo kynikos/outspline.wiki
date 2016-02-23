@@ -18,13 +18,13 @@ to add some useful features.
 
 You can make use of an
 [AUR helper](https://wiki.archlinux.org/index.php/AUR_helpers) to automate the
-installation procedure. For example, using *yaourt*, simply run:
+installation procedure. For example, using *pacaur*, simply run:
 
-    $ yaourt outspline
+    $ pacaur -y outspline
 
 Similarly, to install an additional component:
 
-    $ yaourt outspline-extra
+    $ pacaur -y outspline-extra
 
 ### Manual build
 
