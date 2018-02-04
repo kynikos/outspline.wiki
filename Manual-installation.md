@@ -15,16 +15,16 @@ Change directory to a safe workspace:
 
 Now download the main Outspline component: navigate to
 https://sourceforge.net/projects/outspline/files/main/ for a list of the
-released versions. For example, for the 0.8.3 version:
+released versions. For example, for the 0.8.4 version:
 
-    $ curl -LO http://downloads.sourceforge.net/project/outspline/main/outspline-0.8.3.tar.bz2
+    $ curl -LO http://downloads.sourceforge.net/project/outspline/main/outspline-0.8.4.tar.bz2
 
 The main component already includes the Organism addons.
 
 Extract the archive and change into the extracted directory:
 
-    $ tar xjf outspline-0.8.3.tar.bz2
-    $ cd outspline-0.8.3
+    $ tar xjf outspline-0.8.4.tar.bz2
+    $ cd outspline-0.8.4
 
 Now run the `setup.py` script with root privileges:
 

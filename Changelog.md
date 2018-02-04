@@ -2,6 +2,10 @@ Watch this GitHub project or subscribe to the
 [SourceForge](https://sourceforge.net/projects/outspline/) page to receive
 notifications for new releases.
 
+### 0.8.4
+
+* Bugfixes
+
 ### 0.8.3
 
 * Bugfixes
